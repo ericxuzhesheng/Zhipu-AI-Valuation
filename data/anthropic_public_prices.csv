@@ -8,3 +8,4 @@ trade_date,open,high,low,close,vol,source_url,retrieved_at_beijing
 20261130,96.62,109.0,95.66,106.45,378657600.0,https://api.nasdaq.com/api/quote/ANT/historical,2026-12-03
 20261201,104.89,113.163,101.4,110.76,180832900.0,https://api.nasdaq.com/api/quote/ANT/historical,2026-12-03
 20261202,106.9,114.77,106.3106,111.78,131169000.0,https://api.nasdaq.com/api/quote/ANT/historical,2026-12-03
+20261203,116.835,123.2,115.5,121.04,178704600.0,https://api.nasdaq.com/api/quote/ANT/historical,2026-12-04

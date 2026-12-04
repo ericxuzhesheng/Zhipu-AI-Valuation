@@ -1,15 +1,15 @@
-# Anthropic IPO 底稿（起始版本 2026-10-11，信息复核至 2026-11-27）
+# Anthropic IPO 底稿（起始版本 2026-10-11，信息复核至 2026-12-04）
 
 2026-10-11 从 `D:/Quant/Financial Valuation & Modeling/midterm/anthropic_ipo_20260930/` 迁入，共 28 项原始内容；源文件夹已清空。原目录名虽含 20260930，Excel 和生成脚本的研究截止日实际为 2026-10-11。旧版底稿通过 Git 历史查阅。
 
 | 入口 | 内容 |
 |---|---|
-| [估值工作簿](Anthropic_IPO_Basic_Valuation.xlsx) | 保留 Valuation / Comps / Inputs 三表；当前披露已同步至 11 月 27 日 17:30 北京的信息截点 |
+| [估值工作簿](Anthropic_IPO_Basic_Valuation.xlsx) | 保留 Valuation / Comps / Inputs 三表；当前披露已同步至 12 月 4 日 17:30 北京的信息截点 |
 | [演示 PDF](Anthropic_IPO_Valuation_Beamer.pdf) | 同步收入锚、DCF、最终定价及首日收盘 |
 | [演示源文件](Anthropic_IPO_Valuation_Beamer.tex) | 本地 XeLaTeX 可编译 |
 | [生成脚本](build_model.mjs) | 输出路径改为本目录，不再写回源文件夹 |
 
-DCF EV 为 US$788.539bn，前瞻收入倍数法 EV 为 US$1,950bn。底稿起始日为 10 月 11 日，当前工作簿的信息复核截止已更新至 IPO 交割与 11 月 25 日已收盘行情，估值日仍假设为 12 月 31 日。历史 IPO 投资者讨论基准为 US$1,500bn；原 US$2,000bn 保留为历史压力情景。季度收入及年度假设对照已加入工作簿，US$64bn 仍为分析者假设。来源见[Git 提交历史](https://github.com/ericxuzhesheng/Zhipu-AI-Valuation/commits/main/)。
+DCF EV 为 US$788.539bn，前瞻收入倍数法 EV 为 US$1,950bn。底稿起始日为 10 月 11 日，当前工作簿的信息复核截止已更新至 IPO 交割与 12 月 3 日已收盘行情，估值日仍假设为 12 月 31 日。历史 IPO 投资者讨论基准为 US$1,500bn；原 US$2,000bn 保留为历史压力情景。季度收入及年度假设对照已加入工作簿，US$64bn 仍为分析者假设。来源见[Git 提交历史](https://github.com/ericxuzhesheng/Zhipu-AI-Valuation/commits/main/)。
 
 ## 已纳入智谱项目
 
@@ -31,4 +31,8 @@ DCF EV 为 US$788.539bn，前瞻收入倍数法 EV 为 US$1,950bn。底稿起始
 
 Anthropic 正式发行价为 US$83，11 月 19 日纳斯达克首日收于 US$97.17，较发行价上涨 17.1%。按正式招股书，基础发行公司毛款 US$79.38bn，售股股东毛款 US$1.96bn。计入 US$26bn 并行私募后，公司预计净募资 US$104.8bn，全额超配情景为 US$117.0bn。两种情景均另扣预计 US$4.3bn RSU 代扣款。按基础发行的 A 股与会计口径流通在外 N 股，首日股权价值代理为 US$1,202.3bn。截止北京时间 11 月 20 日 17:30，交割尚未纳入当期快照。 [价格与募资桥](../../eventstudy/anthropic_ipo_priced_bridge.csv)
 
-Anthropic 于美国当地 11 月 20 日完成 IPO、全额超额配售和 US$26.0bn 并行私募。公司 IPO 毛款 US$91.58bn，含私募合计 US$117.58bn，售股股东另得 US$1.96bn。招股书估计公司净款 US$117.0bn，扣预计 RSU 代扣款后约 US$112.7bn。ANT 11 月 25 日收 US$82.79，较发行价低 0.25%。以招股书列示的 A 股和会计口径 N 股加全额超配推算，股权价值约 US$1,036.5bn。 11 月 25 日 16:10:29 美东时间提交的 8-K 对应北京时间 11 月 26 日 05:10:29，晚于该美股交易日收盘。用九月资产负债数据加上估计融资净增量，可得净现金代理 US$237.3bn，条件式股权 DCF US$1,025.8bn。该敏感性未滚动第四季度经营现金。招股书列示 12 月 15 日下一批最多 3.03 亿股具转售资格，实际成交以日后披露为准。[SEC 8-K](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) · [交割与估值对账](../../eventstudy/anthropic_ipo_settled_bridge.csv)
+Anthropic 于美国当地 11 月 20 日完成 IPO、全额超额配售和 US$26.0bn 并行私募。公司 IPO 毛款 US$91.58bn，含私募合计 US$117.58bn，售股股东另得 US$1.96bn。招股书估计公司净款 US$117.0bn，扣预计 RSU 代扣款后约 US$112.7bn。ANT 12 月 3 日收 US$121.04，较发行价高 45.83%。以招股书列示的 A 股和会计口径 N 股加全额超配推算，股权价值约 US$1,515.4bn。 11 月 25 日 16:10:29 美东时间提交的 8-K 对应北京时间 11 月 26 日 05:10:29，晚于该美股交易日收盘。用九月资产负债数据加上估计融资净增量，可得净现金代理 US$237.3bn，条件式股权 DCF US$1,025.8bn。该敏感性未滚动第四季度经营现金。招股书列示 12 月 15 日下一批最多 3.03 亿股具转售资格，实际成交以日后披露为准。[SEC 8-K](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) · [交割与估值对账](../../eventstudy/anthropic_ipo_settled_bridge.csv)
+
+### 上市后指数进展
+
+纳斯达克于 12 月 3 日 20:00 美东时间（北京时间 12 月 4 日 09:00）确认，ANT 将于 12 月 21 日美股开盘前纳入 Nasdaq-100。12 月 3 日股价早于公告，公告后的首个完整交易日尚未收盘。[纳斯达克公告](https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december) MSCI 全球标准指数大型股组和彭博美国股票指数分别于 12 月 1 日和 2 日生效。富时罗素公告列明美国罗素指数于 12 月 14 日开盘生效，FTSE GEIS 于 12 月 21 日开盘生效。指数日程不计入经营现金流。招股书所列 12 月 15 日转售资格按独立事项跟踪。[指数公告与披露核验](../../data/disclosure_review_2026-12-04.csv)

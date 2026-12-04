@@ -17,7 +17,7 @@ if (process.argv.includes('--inspect')) {
   inputs.getRange('D8').values = [[new Date(`${expected.cutoff}T00:00:00Z`)]];
   inputs.getRange('C3').values = [['USD billions. Information cutoff: ' + expected.cutoff + ', 17:30 Beijing.']];
   valuation.getRange('C3').values = [['USD billions. ' + expected.cutoff + ' snapshot. Assumed DCF date: 31 Dec 2026.']];
-  inputs.getRange('F8').values = [['IPO settlement and latest Nasdaq close below [S29/S30].']];
+  inputs.getRange('F8').values = [['IPO settlement and Nasdaq close below [S29/S30]. See the Dec 4 disclosure ledger for index milestones.']];
   inputs.getRange('F12').values = [['Zero remains a Dec-2026 assumption. September liquidity and debt sensitivities appear below.']];
   inputs.getRange('F16').values = [['IPO and placement closed. Gross proceeds and net estimates appear below.']];
   inputs.getRange('F18').values = [['Prospectus pro forma A and N share counts are shown below.']];

@@ -82,8 +82,12 @@ The 31 August boundary also prevents a tempting causal mistake. Zhipu rose 9.63%
 
 *Inputs: market prices through 2026-08-31 for the core Zhipu/MiniMax series in `data/`; CAR tables to `eventstudy/car_robustness.csv`; charts to `figures/`.*
 
-## November 27 supplementary cutoff
+## December 4 supplementary cutoff
 
-The core five events and bootstrap retain the August 31 sample end. Zhipu's buyback intention, MiniMax H3-Image and ZCode v3.18.2 each now have nine drift sessions. The EGM window starts on November 16 and has eight drift sessions.
+The five core releases and block bootstrap retain the August 31 sample end. The November 16 governance window now has nine drift sessions. GLM-5.4 Coding Plan availability has two reaction observations and eight of nine drift observations.
 
-GLM-5.4 Coding Plan availability is a provisional November 23 event with two reaction sessions and three drift sessions. The reported daytime availability overlaps ZCode 4.0.0. The later technical announcement cannot explain the November 23 close. Wenge AI's proposal was announced at 18:05 Beijing on November 26. Its window starts on November 27 and has one reaction observation. The two-day window is incomplete and drift is blank. [Supplementary results](eventstudy/october_window_update.csv) · [Sources](data/disclosure_review_2026-11-27.csv)
+Wenge AI's November 26 buyback proposal now has two reaction and four drift observations. The November 30 circular added an H-share issue mandate proposal and a December 17 EGM notice. It was posted at 18:38 Beijing, so the distinct window starts on December 1 and has two reaction and two drift observations.
+
+AutoClaw's GLM-5.4 announcement dated December 3 has two provisional reaction observations and no drift. MiniMax M4 dated December 4 has one provisional reaction observation and no drift. The official pages give dates only. The two companies' HSCEI additions were scheduled for implementation after the December 4 close, effective December 7, so the product windows overlap index-related trading. [Supplementary results](eventstudy/october_window_update.csv) · [Source review](data/disclosure_review_2026-12-04.csv)
+
+Nasdaq announced at 20:00 EST on December 3 (09:00 Beijing on December 4) that ANT will join the Nasdaq-100 before the December 21 open. The December 3 close preceded the announcement. The first eligible regular-session close is December 4 US time, outside this cutoff. [Nasdaq announcement](https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december)

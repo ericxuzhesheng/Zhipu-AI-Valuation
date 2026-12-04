@@ -42,7 +42,7 @@ class MarketDataTests(unittest.TestCase):
 class EventPanelTests(unittest.TestCase):
     def test_october_supplement_preserves_incomplete_and_after_close_windows(self) -> None:
         panel = pd.read_csv(ROOT / 'eventstudy/october_window_update.csv').set_index('event')
-        self.assertTrue(panel.data_cutoff.eq('2026-11-27').all())
+        self.assertTrue(panel.data_cutoff.eq('2026-12-04').all())
         flash = panel.loc['M3.1 Flash general availability']
         self.assertEqual(flash.day0, '2026-10-20')
         self.assertEqual(flash.reaction_days, 2)
@@ -69,16 +69,23 @@ class EventPanelTests(unittest.TestCase):
         self.assertEqual(buyback.drift_days, 9)
         egm = panel.loc['Related-party EGM results after close']
         self.assertEqual(egm.day0, '2026-11-16')
-        self.assertEqual(egm.drift_days, 8)
-        self.assertFalse(egm.drift_full)
+        self.assertEqual(egm.drift_days, 9)
+        self.assertTrue(egm.drift_full)
         glm54 = panel.loc['GLM-5.4 Coding Plan availability']
-        self.assertEqual(glm54.drift_days, 3)
+        self.assertEqual(glm54.drift_days, 8)
         self.assertFalse(glm54.drift_full)
         wenge = panel.loc['Proposed H-share buyback after close']
         self.assertEqual(wenge.day0, '2026-11-27')
-        self.assertEqual(wenge.reaction_days, 1)
-        self.assertFalse(wenge.reaction_full)
-        self.assertTrue(pd.isna(wenge.drift_mean))
+        self.assertEqual(wenge.reaction_days, 2)
+        self.assertTrue(wenge.reaction_full)
+        self.assertEqual(wenge.drift_days, 4)
+        circular = panel.loc['Issue mandate and EGM circular after close']
+        self.assertEqual(circular.day0, '2026-12-01')
+        self.assertEqual(circular.drift_days, 2)
+        m4 = panel.loc['M4 availability']
+        self.assertEqual(m4.reaction_days, 1)
+        self.assertFalse(m4.reaction_full)
+        self.assertTrue(pd.isna(m4.drift_mean))
 
     def test_event_catalog_input_drives_panel(self) -> None:
         events = event_panel.load_panel_events()
@@ -153,7 +160,7 @@ class ValuationTests(unittest.TestCase):
     def test_anthropic_latest_disclosures_and_historical_benchmark(self) -> None:
         _, latest = anthropic_ipo_crosscheck.calculate()
         _, historical = anthropic_ipo_crosscheck.calculate(ipo_benchmark=2000)
-        self.assertEqual(latest['Information cutoff'], '2026-11-27 (Beijing time)')
+        self.assertEqual(latest['Information cutoff'], '2026-12-04 (Beijing time)')
         self.assertEqual(latest['Reported IPO equity benchmark (USD bn)'], 1500)
         self.assertAlmostEqual(latest['Reported Q1-Q3 revenue (USD bn)'], 33.242)
         self.assertAlmostEqual(latest['Q4 revenue required for annual anchor (USD bn)'], 30.758)

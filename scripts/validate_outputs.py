@@ -17,8 +17,8 @@ from anthropic_ipo_crosscheck import INFORMATION_CUTOFF
 ROOT = Path(__file__).resolve().parents[1]
 PAPER = ROOT / "paper" / "main.tex"
 SUBMISSION_GLOB = "42353012_*.pdf"
-DATA_CUTOFF = 20261127
-US_DATA_CUTOFF = 20261125
+DATA_CUTOFF = 20261204
+US_DATA_CUTOFF = 20261203
 
 
 def fail(message: str) -> None:

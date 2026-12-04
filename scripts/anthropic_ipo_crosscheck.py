@@ -1,6 +1,6 @@
 """Reproduce the user's companion Anthropic IPO model as a separate comparison.
 
-USD billions; Anthropic information cutoff 2026-11-10; assumed valuation date 2026-12-31.
+USD billions; Anthropic information cutoff 2026-12-04; assumed valuation date 2026-12-31.
 Model assumptions are not company guidance or a completed funding transaction.
 """
 from pathlib import Path
@@ -16,7 +16,7 @@ FORWARD_MULTIPLE = 10.0
 DISCLOSURES = pd.read_csv(ROOT / 'data/anthropic_ipo_disclosures_input.csv').set_index('metric')
 IPO_BENCHMARK = float(DISCLOSURES.loc['Historical IPO equity discussion', 'value'])
 NET_CASH_ASSUMPTION = 0.0
-INFORMATION_CUTOFF = '2026-11-27'
+INFORMATION_CUTOFF = '2026-12-04'
 S1_FINANCIALS = pd.read_csv(ROOT / 'data/anthropic_s1_financials_input.csv').set_index('period')
 S1_BALANCE = pd.read_csv(ROOT / 'data/anthropic_s1_balance_input.csv').set_index('metric')
 

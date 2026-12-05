@@ -67,3 +67,6 @@ SenseTime,hk00020,2026-12-03,1.03,https://query1.finance.yahoo.com/v8/finance/ch
 SenseTime,hk00020,2026-12-04,1.005,https://query1.finance.yahoo.com/v8/finance/chart/0020.HK
 Phancy,hk06682,2026-12-03,19.3,https://query1.finance.yahoo.com/v8/finance/chart/6682.HK
 Phancy,hk06682,2026-12-04,19.21,https://query1.finance.yahoo.com/v8/finance/chart/6682.HK
+Cloudflare,NET,2026-12-04,384.010009765625,https://query1.finance.yahoo.com/v8/finance/chart/NET
+Palantir,PLTR,2026-12-04,177.9199981689453,https://query1.finance.yahoo.com/v8/finance/chart/PLTR
+Snowflake,SNOW,2026-12-04,293.19000244140625,https://query1.finance.yahoo.com/v8/finance/chart/SNOW

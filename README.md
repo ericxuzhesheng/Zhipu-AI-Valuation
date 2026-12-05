@@ -91,7 +91,9 @@
 
 10 月 2 日港交所月报确认智谱总股本为 487,588,090 股。9 月 30 日盘后公告授予 1,222,934 股奖励，尚未归属，九月未因此发行新股；10 月 9 日盘后仅补充绩效条件。已发行股本及原现金桥保留，未把尚未归属奖励直接当作新增已发行股份。
 
-11 月 23 日 GLM-5.4 Coding Plan 补充窗口已观察两日反应、八日漂移。12 月 3 日 AutoClaw 接入 GLM-5.4，暂计两日反应；12 月 4 日 MiniMax 发布 M4，暂计一日反应。两条发布均只有官方日期，且与指数调整时点重叠。智谱与 MiniMax 的恒生中国企业指数调整于 12 月 4 日收盘后实施，12 月 7 日生效。智谱股东会窗口已有九日漂移。原五事件与 bootstrap 维持 8 月 31 日边界。[披露核验](data/disclosure_review_2026-12-04.csv)
+11 月 23 日 GLM-5.4 Coding Plan 补充窗口已观察两日反应、八日漂移。12 月 3 日 AutoClaw 接入 GLM-5.4，暂计两日反应。MiniMax 于北京时间 12 月 3 日 23:15 正式公布 M4，次日港股收 HK$155.4（+17.19%），补充窗口已有一日反应。智谱与 MiniMax 的恒生中国企业指数调整于 12 月 4 日收盘后实施，12 月 7 日生效。智谱股东会窗口已有九日漂移。原五事件与 bootstrap 维持 8 月 31 日边界。[披露核验](data/disclosure_review_2026-12-04.csv)
+
+M4 已通过 API、M Plan 和 MiniMax Code 提供。每百万 token 的输入／输出／缓存读取挂牌价为海外 US$0.80／3.10／0.05、国内 ¥5／20／0.30。12 月 5 日复核时，官方仓库仍待发布权重。估值继续采用披露的实际收入，后续跟踪付费使用和推理成本。[国内费率](https://platform.minimax.cn/docs/pricing/overview) · [海外费率](https://platform.minimax.io/docs/pricing/overview) · [官方仓库](https://github.com/MiniMax-AI/MiniMax-M4)
 
 闻歌 11 月 26 日 18:05 公告拟回购最多 HK$1 亿，后续窗口已有两日反应、四日漂移。11 月 30 日 18:38 通函新增最多 20% 的 H 股发行授权提案，拟于 12 月 17 日表决。11 月月报确认三家公司股数未变。回购及发行仍待表决，产品发布也未带来新的经营预测输入。[补充窗口](eventstudy/october_window_update.csv)
 
@@ -236,7 +238,7 @@ python scripts/validate_outputs.py
 
 ### Project Overview
 
-The information cutoff is December 4, 17:30 Beijing. Hong Kong prices end December 4 and US prices December 3. The GLM-5.4 Coding Plan window has two reaction sessions and eight drift sessions. AutoClaw and MiniMax M4 receive separate provisional windows. The December 4 HSCEI adjustment overlaps those observations. [Source review](data/disclosure_review_2026-12-04.csv)
+The information cutoff is December 4, 17:30 Beijing. Hong Kong prices end December 4 and US prices December 3. The GLM-5.4 Coding Plan window has two reaction sessions and eight drift sessions. AutoClaw has a date-only provisional window. MiniMax announced M4 at 23:15 Beijing on December 3, after the Hong Kong close. Its separate window begins on December 4 and has one observation. The December 4 HSCEI adjustment overlaps that session. [Source review](data/disclosure_review_2026-12-04.csv)
 
 
 I built this project around a valuation problem that conventional earnings-surprise analysis handles poorly. Zhipu AI listed under 2513.HK on 8 January 2026, becoming the first publicly traded foundation-model laboratory. By the close on 4 December, its market capitalization was approximately US$22.7 billion. Results released after the 31 August close showed H1 revenue of RMB953.9 million, up 399.7 percent, with open-platform and API sales contributing 86.5 percent. Operating loss nevertheless widened to RMB2.15 billion, and adjusted net loss increased by 12.1 percent. The central question is therefore measurable: how much future operating performance has the market already paid for?

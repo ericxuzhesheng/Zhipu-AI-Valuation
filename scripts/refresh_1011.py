@@ -91,7 +91,7 @@ def main():
     supplement.loc[supplement.event.eq('Proposed H-share buyback after close'), 'source_type'] = 'HKEX Nov26 18:05 Beijing; first subsequent session Nov27; authorization pending'
     supplement.loc[supplement.event.eq('Issue mandate and EGM circular after close'), 'source_type'] = 'HKEX Nov30 18:38 Beijing; first subsequent close Dec1; proposed 20% H-share issue mandate'
     supplement.loc[supplement.event.eq('GLM-5.4 in AutoClaw'), 'source_type'] = 'Official Dec3 date only; provisional window overlaps MiniMax M4 and index implementation'
-    supplement.loc[supplement.event.eq('M4 availability'), 'source_type'] = 'Official Dec4 date only; provisional window overlaps index implementation'
+    supplement.loc[supplement.event.eq('M4 availability'), 'source_type'] = 'Official broad launch Dec3 23:15 Beijing; first subsequent close Dec4; overlaps HSCEI implementation'
     supplement['reaction_full'] = supplement.reaction_days.eq(2)
     supplement.insert(0,'data_cutoff',DATE)
     supplement.to_csv(ROOT/'eventstudy/october_window_update.csv',index=False)

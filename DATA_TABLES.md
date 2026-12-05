@@ -31,6 +31,8 @@ Fundamentals come from the **HKEX Chapter-18C prospectus**, **2025 Annual Report
 | Latest market cap | **~HK$176.8B (~US$22.7B)** | ~HK$54.8B (~US$7.02B) | ~RMB5.77B (~US$0.81B) |
 | Equity value / revenue | **108.2x (LTM 2026H1)** | 42.5x (LTM 2026H1) | 12.5x (LTM 2026H1; different model) |
 
+MiniMax closed at HK$132.6 (+19.14%) on December 3 and HK$155.4 (+17.19%) on December 4. The December 3 official 23:15 Beijing announcement followed the first of those closes. M4 list prices per million tokens are US$0.80 / US$3.10 / US$0.05 overseas and CNY5 / CNY20 / CNY0.30 in China for input, output and cached input reads respectively. The comparable multiple still uses disclosed LTM revenue. [Source review](data/disclosure_review_2026-12-04.csv)
+
 See the [comparable inputs](data/valuation_comps_input.csv) for carried-forward share counts and dated reference inputs.
 
 ## Table D3 - Layered Valuation Comparables

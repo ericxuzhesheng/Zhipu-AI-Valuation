@@ -80,6 +80,7 @@ def main():
         ('Wenge AI','01956.HK','Issue mandate and EGM circular after close','2026-12-01','capital_allocation','WengeAI_daily.csv','Zhipu_KnowledgeAtlas_daily.csv'),
         ('Zhipu','02513.HK','GLM-5.4 in AutoClaw','2026-12-03','developer_tool','Zhipu_KnowledgeAtlas_daily.csv','MiniMax_daily.csv'),
         ('MiniMax','00100.HK','M4 availability','2026-12-04','foundation_model','MiniMax_daily.csv','Zhipu_KnowledgeAtlas_daily.csv'),
+        ('MiniMax','00100.HK','MFlashKV source release','2026-12-07','inference_infrastructure','MiniMax_daily.csv','Zhipu_KnowledgeAtlas_daily.csv'),
     ]]
     supplement = event_panel.event_panel_rows(events)
     supplement.loc[supplement.drift_days.eq(0), ['drift_mean', 'drift_peer']] = None
@@ -92,6 +93,7 @@ def main():
     supplement.loc[supplement.event.eq('Issue mandate and EGM circular after close'), 'source_type'] = 'HKEX Nov30 18:38 Beijing; first subsequent close Dec1; proposed 20% H-share issue mandate'
     supplement.loc[supplement.event.eq('GLM-5.4 in AutoClaw'), 'source_type'] = 'Official Dec3 date only; provisional window overlaps MiniMax M4 and index implementation'
     supplement.loc[supplement.event.eq('M4 availability'), 'source_type'] = 'Official broad launch Dec3 23:15 Beijing; first subsequent close Dec4; overlaps HSCEI implementation'
+    supplement.loc[supplement.event.eq('MFlashKV source release'), 'source_type'] = 'Official Dec7 11:35 Beijing; overlaps M4 reaction, Partner Day and HSCEI effective session'
     supplement['reaction_full'] = supplement.reaction_days.eq(2)
     supplement.insert(0,'data_cutoff',DATE)
     supplement.to_csv(ROOT/'eventstudy/october_window_update.csv',index=False)

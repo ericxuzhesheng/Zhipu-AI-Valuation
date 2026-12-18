@@ -1,15 +1,15 @@
-# Anthropic IPO 底稿（起始版本 2026-10-11，信息复核至 2026-12-11）
+# Anthropic IPO 底稿（起始版本 2026-10-11，信息复核至 2026-12-18）
 
 2026-10-11 从 `D:/Quant/Financial Valuation & Modeling/midterm/anthropic_ipo_20260930/` 迁入，共 28 项原始内容；源文件夹已清空。原目录名虽含 20260930，Excel 和生成脚本的研究截止日实际为 2026-10-11。旧版底稿通过 Git 历史查阅。
 
 | 入口 | 内容 |
 |---|---|
-| [估值工作簿](Anthropic_IPO_Basic_Valuation.xlsx) | 保留 Valuation / Comps / Inputs 三表；当前披露已同步至 12 月 11 日 17:30 北京的信息截点 |
+| [估值工作簿](Anthropic_IPO_Basic_Valuation.xlsx) | 保留 Valuation / Comps / Inputs 三表；当前披露已同步至 12 月 18 日 17:30 北京的信息截点 |
 | [演示 PDF](Anthropic_IPO_Valuation_Beamer.pdf) | 同步收入锚、DCF、最终定价及首日收盘 |
 | [演示源文件](Anthropic_IPO_Valuation_Beamer.tex) | 本地 XeLaTeX 可编译 |
 | [生成脚本](build_model.mjs) | 输出路径改为本目录，不再写回源文件夹 |
 
-DCF EV 为 US$788.539bn，前瞻收入倍数法 EV 为 US$1,950bn。底稿起始日为 10 月 11 日，当前工作簿的信息复核截止已更新至 IPO 交割与 12 月 10 日已收盘行情，估值日仍假设为 12 月 31 日。历史 IPO 投资者讨论基准为 US$1,500bn；原 US$2,000bn 保留为历史压力情景。季度收入及年度假设对照已加入工作簿，US$64bn 仍为分析者假设。来源见[Git 提交历史](https://github.com/ericxuzhesheng/Zhipu-AI-Valuation/commits/main/)。
+DCF EV 为 US$788.539bn，前瞻收入倍数法 EV 为 US$1,950bn。底稿起始日为 10 月 11 日，当前工作簿的信息复核截止已更新至 IPO 交割与 12 月 17 日已收盘行情，估值日仍假设为 12 月 31 日。历史 IPO 投资者讨论基准为 US$1,500bn；原 US$2,000bn 保留为历史压力情景。季度收入及年度假设对照已加入工作簿，US$64bn 仍为分析者假设。来源见[Git 提交历史](https://github.com/ericxuzhesheng/Zhipu-AI-Valuation/commits/main/)。
 
 ## 已纳入智谱项目
 
@@ -31,12 +31,14 @@ DCF EV 为 US$788.539bn，前瞻收入倍数法 EV 为 US$1,950bn。底稿起始
 
 Anthropic 正式发行价为 US$83，11 月 19 日纳斯达克首日收于 US$97.17，较发行价上涨 17.1%。按正式招股书，基础发行公司毛款 US$79.38bn，售股股东毛款 US$1.96bn。计入 US$26bn 并行私募后，公司预计净募资 US$104.8bn，全额超配情景为 US$117.0bn。两种情景均另扣预计 US$4.3bn RSU 代扣款。按基础发行的 A 股与会计口径流通在外 N 股，首日股权价值代理为 US$1,202.3bn。截止北京时间 11 月 20 日 17:30，交割尚未纳入当期快照。 [价格与募资桥](../../eventstudy/anthropic_ipo_priced_bridge.csv)
 
-Anthropic 于美国当地 11 月 20 日完成 IPO、全额超额配售和 US$26.0bn 并行私募。公司 IPO 毛款 US$91.58bn，含私募合计 US$117.58bn，售股股东另得 US$1.96bn。招股书估计公司净款 US$117.0bn，扣预计 RSU 代扣款后约 US$112.7bn。ANT 12 月 10 日收 US$116.20，较发行价高 40.00%。以招股书列示的 A 股和会计口径 N 股加全额超配推算，股权价值约 US$1,454.8bn。 11 月 25 日 16:10:29 美东时间提交的 8-K 对应北京时间 11 月 26 日 05:10:29，晚于该美股交易日收盘。用九月资产负债数据加上估计融资净增量，可得净现金代理 US$237.3bn，条件式股权 DCF US$1,025.8bn。该敏感性未滚动第四季度经营现金。招股书列示 12 月 15 日下一批最多 3.03 亿股具转售资格，实际成交以日后披露为准。[SEC 8-K](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) · [交割与估值对账](../../eventstudy/anthropic_ipo_settled_bridge.csv)
+Anthropic 于美国当地 11 月 20 日完成 IPO、全额超额配售和 US$26.0bn 并行私募。公司 IPO 毛款 US$91.58bn，含私募合计 US$117.58bn，售股股东另得 US$1.96bn。招股书估计公司净款 US$117.0bn，扣预计 RSU 代扣款后约 US$112.7bn。ANT 12 月 17 日收 US$137.50，较发行价高 65.66%。以招股书列示的 A 股和会计口径 N 股加全额超配推算，股权价值约 US$1,721.5bn。 11 月 25 日 16:10:29 美东时间提交的 8-K 对应北京时间 11 月 26 日 05:10:29，晚于该美股交易日收盘。用九月资产负债数据加上估计融资净增量，可得净现金代理 US$237.3bn，条件式股权 DCF US$1,025.8bn。该敏感性未滚动第四季度经营现金。[SEC 8-K](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) · [交割与估值对账](../../eventstudy/anthropic_ipo_settled_bridge.csv)
 
 ### 上市后指数进展
 
-纳斯达克于美东 12 月 3 日盘后确认，ANT 将于 12 月 21 日开盘前纳入 Nasdaq-100。公告后首个美股收盘为 12 月 4 日的 US$126.00，较前收 US$121.04 上涨 4.10%。纳斯达克完整调整名单及罗素指数调整均排在 12 月 11 日美股收盘后。[纳斯达克公告](https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december) · [富时罗素公告](https://research.ftserussell.com/products/index-notices/home/getnotice?id=2622567)
+纳斯达克 12 月 11 日 20:00 美东时间（北京时间 12 月 12 日 09:00）发布完整名单，ANT 将于 12 月 21 日开盘前纳入 Nasdaq-100。富时罗素美国指数纳入已于 12 月 14 日开盘生效，FTSE GEIS 排定 12 月 21 日开盘生效。[纳斯达克最终名单](https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12) · [富时罗素公告](https://research.ftserussell.com/products/index-notices/home/getnotice?id=2622567)
 
-MSCI 全球标准指数大型股组和彭博美国股票指数分别于 12 月 1 日和 2 日生效。富时罗素美国指数纳入于 12 月 14 日开盘生效，FTSE GEIS 于 12 月 21 日开盘生效。招股书列明 12 月 15 日的转售资格上限。 [指数公告与披露核验](../../data/disclosure_review_2026-12-11.csv)
+招股书所列 12 月 15 日转售资格涉及最多 3.03 亿股（A 股 1.74 亿、N 股 1.29 亿）。ANT 当日收 US$129.22（+4.88%），实际出售数量未见披露。彭博于美东 12 月 16 日 12:16（北京时间 12 月 17 日 01:16）报道约 US$17bn 芯片融资洽谈。截至本期未见相应交割披露，融资桥沿用已披露交易。[正式招股书](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) · [彭博报道](https://news.bloomberglaw.com/tech-and-telecom-law/anthropic-seeks-17-billion-debt-deal-to-buy-nvidia-chips-1)
+
+MSCI 全球标准指数大型股组和彭博美国股票指数分别于 12 月 1 日和 2 日生效。 [指数公告与披露核验](../../data/disclosure_review_2026-12-18.csv)
 
 Anthropic 于 12 月 10 日更新风险评估和部署审批说明。SEC 截至本期未见新定期财报，经营假设仍采用向 SEC 申报的财务披露和现有模型输入。[公司风险报告](https://www.anthropic.com/news/risk-report-updates)

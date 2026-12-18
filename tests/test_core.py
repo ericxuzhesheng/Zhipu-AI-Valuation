@@ -42,7 +42,7 @@ class MarketDataTests(unittest.TestCase):
 class EventPanelTests(unittest.TestCase):
     def test_october_supplement_preserves_incomplete_and_after_close_windows(self) -> None:
         panel = pd.read_csv(ROOT / 'eventstudy/october_window_update.csv').set_index('event')
-        self.assertTrue(panel.data_cutoff.eq('2026-12-11').all())
+        self.assertTrue(panel.data_cutoff.eq('2026-12-18').all())
         flash = panel.loc['M3.1 Flash general availability']
         self.assertEqual(flash.day0, '2026-10-20')
         self.assertEqual(flash.reaction_days, 2)
@@ -81,16 +81,22 @@ class EventPanelTests(unittest.TestCase):
         self.assertEqual(wenge.drift_days, 9)
         circular = panel.loc['Issue mandate and EGM circular after close']
         self.assertEqual(circular.day0, '2026-12-01')
-        self.assertEqual(circular.drift_days, 7)
+        self.assertEqual(circular.drift_days, 9)
         m4 = panel.loc['M4 availability']
         self.assertEqual(m4.reaction_days, 2)
         self.assertTrue(m4.reaction_full)
-        self.assertEqual(m4.drift_days, 4)
+        self.assertEqual(m4.drift_days, 9)
         mflashkv = panel.loc['MFlashKV source release']
         self.assertEqual(mflashkv.day0, '2026-12-07')
         self.assertEqual(mflashkv.reaction_days, 2)
-        self.assertEqual(mflashkv.drift_days, 3)
+        self.assertEqual(mflashkv.drift_days, 8)
         self.assertFalse(mflashkv.drift_full)
+        for label in ('M4 US hosting after close', 'Repurchase and issuance mandates approved after close'):
+            after_close = panel.loc[label]
+            self.assertEqual(after_close.day0, '2026-12-18')
+            self.assertEqual(after_close.reaction_days, 1)
+            self.assertFalse(after_close.reaction_full)
+            self.assertEqual(after_close.drift_days, 0)
 
     def test_event_catalog_input_drives_panel(self) -> None:
         events = event_panel.load_panel_events()
@@ -165,7 +171,7 @@ class ValuationTests(unittest.TestCase):
     def test_anthropic_latest_disclosures_and_historical_benchmark(self) -> None:
         _, latest = anthropic_ipo_crosscheck.calculate()
         _, historical = anthropic_ipo_crosscheck.calculate(ipo_benchmark=2000)
-        self.assertEqual(latest['Information cutoff'], '2026-12-11 (Beijing time)')
+        self.assertEqual(latest['Information cutoff'], '2026-12-18 (Beijing time)')
         self.assertEqual(latest['Reported IPO equity benchmark (USD bn)'], 1500)
         self.assertAlmostEqual(latest['Reported Q1-Q3 revenue (USD bn)'], 33.242)
         self.assertAlmostEqual(latest['Q4 revenue required for annual anchor (USD bn)'], 30.758)

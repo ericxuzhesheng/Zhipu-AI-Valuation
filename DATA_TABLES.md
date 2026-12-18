@@ -2,6 +2,8 @@
 
 Market data through 2026-12-18 for Hong Kong and 2026-12-17 for the US. Tushare supplied Alphabet, Tencent Finance supplied Hong Kong daily bars except the December 18 Alibaba bar, sourced from East Money, and Nasdaq supplied the other US daily bars. The contextual price bridge uses Yahoo Finance. [Market source manifest](data/market_refresh_2026-12-18.csv)
 Information cutoff 2026-12-18 at 17:30 Beijing. November HKEX returns confirm 487,588,090 Zhipu shares and 352,480,183 MiniMax shares. Wenge confirmed 174,436,207 H shares in its December 17 EGM results. The other contextual peers retain their dated share and FX basis. [Disclosure review](data/disclosure_review_2026-12-18.csv)
+The Hong Kong exchange published Zhipu’s award notice at 21:48 Beijing on December 18, after the 17:30 snapshot. The awards cover 840,964 H shares and are subject to acceptance and vesting. The issued-share basis remains 487,588,090. December 21 is the first scheduled reaction session, with zero reaction and drift observations at the current market cutoff. [HKEX award notice](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801705.pdf)
+
 Fundamentals come from the **HKEX Chapter-18C prospectus**, **2025 Annual Report**, and **H1 2026 interim-results announcement and September 24 interim report** (stock code 2513). All figures are consistent with the paper and `data/zhipu_financials_input.csv`.
 
 ---

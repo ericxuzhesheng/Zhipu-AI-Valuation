@@ -85,6 +85,7 @@ def main():
         ('MiniMax','00100.HK','M4 Highspeed after close','2026-12-15','api_release','MiniMax_daily.csv','Zhipu_KnowledgeAtlas_daily.csv'),
         ('MiniMax','00100.HK','M4 US hosting after close','2026-12-18','api_distribution','MiniMax_daily.csv','Zhipu_KnowledgeAtlas_daily.csv'),
         ('Wenge AI','01956.HK','Repurchase and issuance mandates approved after close','2026-12-18','capital_allocation','WengeAI_daily.csv','Zhipu_KnowledgeAtlas_daily.csv'),
+        ('Zhipu','02513.HK','December share awards after close','2026-12-21','share_award','Zhipu_KnowledgeAtlas_daily.csv','MiniMax_daily.csv'),
     ]]
     supplement = event_panel.event_panel_rows(events)
     supplement.loc[supplement.drift_days.eq(0), ['drift_mean', 'drift_peer']] = None
@@ -101,6 +102,7 @@ def main():
     supplement.loc[supplement.event.eq('M4 Highspeed after close'), 'source_type'] = 'Official Dec14 23:07 Beijing; first subsequent close Dec15'
     supplement.loc[supplement.event.eq('M4 US hosting after close'), 'source_type'] = 'Official Dec17 16:26 Beijing; first subsequent close Dec18'
     supplement.loc[supplement.event.eq('Repurchase and issuance mandates approved after close'), 'source_type'] = 'HKEX Dec17 17:19 Beijing; first subsequent close Dec18; shareholder approval'
+    supplement.loc[supplement.event.eq('December share awards after close'), 'source_type'] = 'HKEX Dec18 21:48 Beijing; first subsequent scheduled session Dec21; conditional employee awards'
     supplement['reaction_full'] = supplement.reaction_days.eq(2)
     supplement.insert(0,'data_cutoff',DATE)
     supplement.to_csv(ROOT/'eventstudy/october_window_update.csv',index=False)

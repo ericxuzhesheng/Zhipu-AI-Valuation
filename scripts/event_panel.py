@@ -84,6 +84,15 @@ def compute_event_window_cars(event: PanelEvent) -> dict:
     day0 = pd.Timestamp(event.day0)
     matches = prices.index[prices["date"] == day0]
     if len(matches) == 0:
+        if day0 > prices["date"].max():
+            return {
+                "included": False,
+                "exclusion_reason": "first reaction session not yet observed",
+                "leakage_days": 0,
+                "reaction_days": 0,
+                "drift_days": 0,
+                "drift_full": False,
+            }
         return {"included": False, "exclusion_reason": "event date not in local price series"}
     loc = int(matches[0])
     if loc < 20:

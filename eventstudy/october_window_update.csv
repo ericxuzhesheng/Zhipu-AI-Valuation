@@ -24,3 +24,4 @@ data_cutoff,company,ticker,event,day0,event_type,source_type,included,exclusion_
 2026-12-18,MiniMax,00100.HK,M4 Highspeed after close,2026-12-15,api_release,Official Dec14 23:07 Beijing; first subsequent close Dec15,True,,12.13,-11.66,1.75,-3.92,-7.72,-11.95,5,2,2,False,True
 2026-12-18,MiniMax,00100.HK,M4 US hosting after close,2026-12-18,api_distribution,Official Dec17 16:26 Beijing; first subsequent close Dec18,True,,-0.93,-2.04,,-5.52,,1.67,5,1,0,False,False
 2026-12-18,Wenge AI,01956.HK,Repurchase and issuance mandates approved after close,2026-12-18,capital_allocation,HKEX Dec17 17:19 Beijing; first subsequent close Dec18; shareholder approval,True,,31.69,-6.94,,-14.16,,-6.98,5,1,0,False,False
+2026-12-18,Zhipu,02513.HK,December share awards after close,2026-12-21,share_award,HKEX Dec18 21:48 Beijing; first subsequent scheduled session Dec21; conditional employee awards,False,first reaction session not yet observed,,,,,,,0,0,0,False,False

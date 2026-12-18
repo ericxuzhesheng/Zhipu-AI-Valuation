@@ -99,6 +99,8 @@ M4 已通过 API、M Plan 和 MiniMax Code 提供。每百万 token 的输入／
 
 闻歌 12 月 17 日 17:19 披露股东通过回购及发行授权，上限分别为 10% 和 20%，会议日 H 股 174,436,207 股。11 月 26 日公告的最多 HK$1 亿回购计划与本次授权分别跟踪。表决结果另列 12 月 18 日起的窗口，现有一日反应。[港交所表决结果](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121700656.pdf) [补充窗口](eventstudy/october_window_update.csv)
 
+12 月 18 日 21:48，智谱披露授予员工奖励，涉及 840,964 股 H 股，受承授及归属条件约束。原快照为北京时间 17:30。本次盘后补录沿用 487,588,090 股已发行股本，事件窗口从 12 月 21 日起，当前反应与漂移均为零个观测。[港交所公告](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801705.pdf)
+
 智谱 11 月 10 日 19:05 公告拟回购最多 HK$40 亿、股数不超过已发行股份 1%。这是意向，未据此扣减现金或股本，也不用于解释当天收盘。回购窗口从 11 月 11 日起单列。
 
 ### 估值结论
@@ -136,6 +138,8 @@ Anthropic 于美国当地 11 月 20 日完成 IPO、全额超额配售和 US$26.
 纳斯达克 12 月 11 日 20:00 美东时间（北京时间 12 月 12 日 09:00）发布完整名单，ANT 将于 12 月 21 日开盘前纳入 Nasdaq-100。富时罗素美国指数纳入已于 12 月 14 日开盘生效，FTSE GEIS 排定 12 月 21 日开盘生效。[纳斯达克最终名单](https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12) · [富时罗素公告](https://research.ftserussell.com/products/index-notices/home/getnotice?id=2622567)
 
 招股书所列 12 月 15 日转售资格涉及最多 3.03 亿股（A 股 1.74 亿、N 股 1.29 亿）。ANT 当日收 US$129.22（+4.88%），实际出售数量未见披露。彭博于美东 12 月 16 日 12:16（北京时间 12 月 17 日 01:16）报道约 US$17bn 芯片融资洽谈。截至本期未见相应交割披露，融资桥沿用已披露交易。[正式招股书](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) · [彭博报道](https://news.bloomberglaw.com/tech-and-telecom-law/anthropic-seeks-17-billion-debt-deal-to-buy-nvidia-chips-1)
+
+Anthropic 的日本及韩国经销计划、Microsoft 365 渠道与合规测试进展已补入对照说明。[企业渠道与经营披露](ANTHROPIC_COMPARISON.md#企业渠道与经营披露)
 
 ### 事件研究
 
@@ -302,6 +306,8 @@ The mix has shifted decisively from on-premise deployment toward API usage and s
 
 MiniMax released its [interim results](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600680.pdf) after the 26 August close. Revenue rose 283.1 percent to US$116.6 million, while Open Platform and enterprise-service revenue rose 703.1 percent to US$73.9 million, or 63.4 percent of the total. Gross margin improved from 12.1 to 17.9 percent, but adjusted net loss widened from US$138.7 million to US$293.0 million. The US$165.2 million LTM revenue used in the peer multiple equals FY2025 revenue less H1 2025 plus H1 2026; it is not a simple annualisation of the latest half.
 
+The Hong Kong exchange published Zhipu’s award notice at 21:48 Beijing on December 18, after the 17:30 snapshot. The awards cover 840,964 H shares and are subject to acceptance and vesting. The issued-share basis remains 487,588,090. December 21 is the first scheduled reaction session, with zero reaction and drift observations at the current market cutoff. [HKEX award notice](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801705.pdf)
+
 ### Valuation Summary (market row at 2026-12-18)
 
 WACC remains 13.5 percent for comparability. Shares are 487.588 million after the September placement. The US$6.293 billion pro forma bridge adds completed placement and bond proceeds to June unrestricted net cash and the July placement, and deducts an issue-date bond-principal proxy of US$3,000.64m (gross proceeds / 1.005). This is not IFRS fair value or a reported September cash balance and excludes undisclosed subsequent cash burn. The live workbook is [`model/valuation_model.xlsx`](model/valuation_model.xlsx), and the paper's Appendix B contains the full ten-year Base case.
@@ -329,6 +335,8 @@ Anthropic closed its IPO, full overallotment and US$26.0bn private placement on 
 Nasdaq released its final list at 20:00 EST on December 11 (09:00 Beijing on December 12), confirming ANT will join the Nasdaq-100 before the December 21 open. Russell US inclusion took effect at the December 14 open, with FTSE GEIS inclusion scheduled before the December 21 open. [Nasdaq final list](https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12) · [FTSE Russell notice](https://research.ftserussell.com/products/index-notices/home/getnotice?id=2622567)
 
 The December 15 prospectus resale-eligibility ceiling was 303 million shares (174 million Class A and 129 million Class N). ANT closed at US$129.22 that session (+4.88%). Actual sales have not been disclosed. At 12:16 EST on December 16 (01:16 Beijing on December 17), Bloomberg reported talks for roughly US$17bn of chip financing. The financing bridge uses disclosed transactions. [Final prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) · [Bloomberg report](https://news.bloomberglaw.com/tech-and-telecom-law/anthropic-seeks-17-billion-debt-deal-to-buy-nvidia-chips-1)
+
+Anthropic announced an initial nine Claude resellers in Japan and Korea and an opt-in Enterprise model-router beta on December 14. Claude for Outlook became generally available on paid plans on December 16. A December 17 beta allows eligible vendors to offer zero data retention to eligible customers. The company separately announced a research-grant programme capped at US$100m. These announcements provide no incremental revenue, realised cost savings or cash-payment schedule for the forecasts. [Reseller announcement](https://claude.com/resources/articles/introducing-reseller-program) · [Router announcement](https://claude.com/resources/articles/auto-model-router) · [Microsoft 365](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise) · [Claude changelog](https://claude.com/changelog?feature=safeguards) · [Newsroom](https://www.anthropic.com/news)
 
 ### Event Study
 

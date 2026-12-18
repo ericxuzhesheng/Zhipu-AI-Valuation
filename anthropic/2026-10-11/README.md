@@ -42,3 +42,9 @@ Anthropic 于美国当地 11 月 20 日完成 IPO、全额超额配售和 US$26.
 MSCI 全球标准指数大型股组和彭博美国股票指数分别于 12 月 1 日和 2 日生效。 [指数公告与披露核验](../../data/disclosure_review_2026-12-18.csv)
 
 Anthropic 于 12 月 10 日更新风险评估和部署审批说明。SEC 截至本期未见新定期财报，经营假设仍采用向 SEC 申报的财务披露和现有模型输入。[公司风险报告](https://www.anthropic.com/news/risk-report-updates)
+
+### 企业渠道与经营披露
+
+12 月 14 日，Anthropic 在日本和韩国推出 Claude 经销计划，首批九家合作方，并开放 Enterprise 模型路由测试。12 月 16 日，Claude for Outlook 向所有付费计划开放。12 月 17 日，合资格供应商可向合资格客户提供零数据留存测试选项。同日，公司另公布最高 1 亿美元的研究资助计划。资助额度、渠道上线和测试结果均未用于调整预测，因为相关支出时点、付费转化与增量收入尚未披露。[经销计划](https://claude.com/resources/articles/introducing-reseller-program) · [模型路由](https://claude.com/resources/articles/auto-model-router) · [Microsoft 365](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise) · [合规功能](https://claude.com/changelog?feature=safeguards) · [公司新闻](https://www.anthropic.com/news)
+
+[披露数据与发布时间](../../data/disclosure_review_2026-12-18.csv)

@@ -97,6 +97,13 @@ class EventPanelTests(unittest.TestCase):
             self.assertEqual(after_close.reaction_days, 1)
             self.assertFalse(after_close.reaction_full)
             self.assertEqual(after_close.drift_days, 0)
+        awards = panel.loc['December share awards after close']
+        self.assertEqual(awards.day0, '2026-12-21')
+        self.assertFalse(awards.included)
+        self.assertEqual(awards.exclusion_reason, 'first reaction session not yet observed')
+        self.assertEqual(awards.reaction_days, 0)
+        self.assertEqual(awards.drift_days, 0)
+        self.assertTrue(pd.isna(awards.raw_day0_return))
 
     def test_event_catalog_input_drives_panel(self) -> None:
         events = event_panel.load_panel_events()

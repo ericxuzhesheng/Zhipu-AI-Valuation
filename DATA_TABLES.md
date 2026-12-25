@@ -1,8 +1,8 @@
 # Data Tables - Zhipu (2513.HK), MiniMax (00100.HK), Wenge AI (01956.HK)
 
-Market data through 2026-12-18 for Hong Kong and 2026-12-17 for the US. Tushare supplied Alphabet, Tencent Finance supplied Hong Kong daily bars except the December 18 Alibaba bar, sourced from East Money, and Nasdaq supplied the other US daily bars. The contextual price bridge uses Yahoo Finance. [Market source manifest](data/market_refresh_2026-12-18.csv)
-Information cutoff 2026-12-18 at 17:30 Beijing. November HKEX returns confirm 487,588,090 Zhipu shares and 352,480,183 MiniMax shares. Wenge confirmed 174,436,207 H shares in its December 17 EGM results. The other contextual peers retain their dated share and FX basis. [Disclosure review](data/disclosure_review_2026-12-18.csv)
-The Hong Kong exchange published Zhipu’s award notice at 21:48 Beijing on December 18, after the 17:30 snapshot. The awards cover 840,964 H shares and are subject to acceptance and vesting. The issued-share basis remains 487,588,090. December 21 is the first scheduled reaction session, with zero reaction and drift observations at the current market cutoff. [HKEX award notice](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801705.pdf)
+Hong Kong and US prices both end December 24. Hong Kong traded a half-day and the US session ended at 13:00 EST (02:00 Beijing on December 25). Tencent Finance supplied Hong Kong bars. Yahoo Finance supplied US bars and the contextual price bridge. ET Net confirmed Zhipu and MiniMax OHLC, and a Nasdaq-hosted report corroborated the ANT close. [Market source manifest](data/market_refresh_2026-12-24.csv)
+Information cutoff 2026-12-25 at 17:30 Beijing. November HKEX returns confirm 487,588,090 Zhipu shares and 352,480,183 MiniMax shares. Wenge confirmed 174,436,207 H shares in its December 17 EGM results. The other contextual peers retain their dated share and FX basis. [Disclosure review](data/disclosure_review_2026-12-25.csv)
+Zhipu’s 840,964 employee awards were announced on December 18 at 21:48 Beijing. The reaction covers December 21 and 22, with two of nine drift sessions observed. Acceptance and vesting remain conditional. The valuation uses 487,588,090 issued shares. [HKEX award notice](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801705.pdf)
 
 Fundamentals come from the **HKEX Chapter-18C prospectus**, **2025 Annual Report**, and **H1 2026 interim-results announcement and September 24 interim report** (stock code 2513). All figures are consistent with the paper and `data/zhipu_financials_input.csv`.
 
@@ -21,23 +21,27 @@ Fundamentals come from the **HKEX Chapter-18C prospectus**, **2025 Annual Report
 | HQ / founded | Beijing, 2019 (Tsinghua KEG) | Shanghai, 2021 | Beijing, 2017 (CAS Inst. of Automation) |
 | Positioning | general foundation-model lab | general/multimodal foundation lab | enterprise decision-intelligence (DIOS/Decitron/Yayi) |
 
-## Table D2 - Market Performance (IPO to 2026-12-18)
+## Table D2 - Market Performance (IPO to 2026-12-24)
 
 | Metric | Zhipu | MiniMax | Wenge AI |
 |---|---|---|---|
 | IPO price (HK$) | 116.20 | 165.00 | 60.70 |
 | Day-1 close (HK$) | 131.5 | 345.0 (+109%) | 111.7 (+84%) |
-| Latest close (HK$) | 510.0 (2026-12-18) | 218.8 (2026-12-18) | 42.14 (2026-12-18) |
-| Return vs IPO | **+339% (~4.4x)** | +33% | -31% |
+| Latest close (HK$) | 471.0 (2026-12-24) | 258.8 (2026-12-24) | 35.10 (2026-12-24) |
+| Return vs IPO | **+305% (~4.1x)** | +57% | -42% |
 | Period high / low (close) | 2,410.0 / 131.5 | 1,238.0 / 87.4 | 111.7 / 30.5 |
-| Latest market cap | **~HK$248.7B (~US$31.9B)** | ~HK$77.1B (~US$9.89B) | ~RMB6.69B (~US$0.94B) |
-| Equity value / revenue | **152.2x (LTM 2026H1)** | 59.9x (LTM 2026H1) | 14.6x (LTM 2026H1; different model) |
+| Latest market cap | **~HK$229.7B (~US$29.4B)** | ~HK$91.2B (~US$11.70B) | ~RMB5.57B (~US$0.78B) |
+| Equity value / revenue | **140.6x (LTM 2026H1)** | 70.8x (LTM 2026H1) | 12.1x (LTM 2026H1; different model) |
 
 MiniMax closed at HK$132.6 (+19.14%) on December 3 and HK$155.4 (+17.19%) on December 4. The December 3 official 23:15 Beijing announcement followed the first of those closes. M4 list prices per million tokens are US$0.80 / US$3.10 / US$0.05 overseas and CNY5 / CNY20 / CNY0.30 in China for input, output and cached input reads respectively. The comparable multiple still uses disclosed LTM revenue. [Launch and pricing review](data/disclosure_review_2026-12-04.csv)
 
 MiniMax announced MFlashKV source code on December 7 under the MIT license. The quoted SSD savings compare storage prices per gigabyte using MiniMax assumptions. Unit inference economics and paid M4 usage remain unreported in the reviewed sources. [Company release](https://www.minimax.io/blog/mflashkv-open)
 
 MiniMax announced M4 Highspeed at 23:07 Beijing on December 14 and US partner hosting at 16:26 on December 17, both after the Hong Kong close. Listed rates per million input/output/cache-read tokens are US$1.60/6.20/0.10 for international Highspeed, US$1.20/4.65/0.075 for US-hosted standard M4, US$2.40/9.30/0.15 for US-hosted Highspeed and CNY10/40/0.60 for mainland Highspeed. These additions use metered API billing. Standard M4 remains available via subscription. The model weights and their licence are pending, and paid usage and realised revenue remain undisclosed. [International rates](https://platform.minimax.io/docs/pricing/overview) · [Mainland rates](https://platform.minimax.cn/docs/pricing/overview) · [Model repository](https://github.com/MiniMax-AI/MiniMax-M4)
+
+Zhipu’s release log dates the GLM-5.4 API to December 2, correcting the previous availability check. The December 23 model-weight announcement followed the Hong Kong close. The licence requires a security review before commercial use for model-as-a-service operators whose group revenue exceeds US$1bn over any consecutive 12 months. December 24 supplied just one reaction observation. [API release log](https://docs.bigmodel.cn/cn/update/new-releases) · [Model history](https://huggingface.co/zai-org/GLM-5.4/commits/main) · [Licence](https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE)
+
+MiniMax published four electronic design automation (EDA) partnerships and an M4 demonstration at 12:11 Beijing on December 22. The two reaction sessions and one drift session overlap US hosting and Zhipu’s employee awards. The announcement gives no contract amount, paid M4 volume or realised revenue. [Company release](https://www.minimax.io/blog/eda-chip-design) · [Channel and pricing checks](data/disclosure_review_2026-12-25.csv)
 
 See the [comparable inputs](data/valuation_comps_input.csv) for carried-forward share counts and dated reference inputs.
 
@@ -47,17 +51,17 @@ The cohorts are deliberately separated because private funding marks, listed-com
 
 | Cohort | Company | Equity-value / revenue | Measurement basis | Use in valuation |
 |---|---|---:|---|---|
-| Core frontier labs | Zhipu | **152.2x** | 2026-12-18 market equity value / LTM 2026H1 revenue | subject company; same listed-peer denominator rule as MiniMax |
-| Core frontier labs | MiniMax | 59.9x | 2026-12-18 market equity value / LTM 2026H1 revenue | direct listed cross-check; not in private-round range |
+| Core frontier labs | Zhipu | **140.6x** | 2026-12-24 market equity value / LTM 2026H1 revenue | subject company; same listed-peer denominator rule as MiniMax |
+| Core frontier labs | MiniMax | 70.8x | 2026-12-24 market equity value / LTM 2026H1 revenue | direct listed cross-check; not in private-round range |
 | Core frontier labs | OpenAI | 34.1x | 2026 financing-round value / 2026 revenue run-rate | primary private transaction |
 | Core frontier labs | Anthropic | 20.5x | 2026 financing-round value / 2026 revenue run-rate | primary private transaction |
 | Core frontier labs | Mistral | 39.0x | older 2025 financing mark / contemporaneous revenue estimate | secondary private transaction |
-| Hong Kong adjacent | SenseTime | 6.4x | 2026-12-18 price-rolled equity value / LTM 2026H1 revenue | display only |
-| Hong Kong adjacent | PHANCY | 1.2x | 2026-12-18 price-rolled equity value / LTM 2026H1 revenue | display only |
-| Hong Kong adjacent | Wenge AI | 14.6x | 2026-12-18 market equity value / LTM 2026H1 revenue | display only |
-| Commercialization reference | Palantir | 104.6x | 2026-12-17 price-rolled equity value / latest complete fiscal-year revenue | display only |
-| Commercialization reference | Cloudflare | 59.9x | 2026-12-17 price-rolled equity value / latest complete fiscal-year revenue | display only |
-| Commercialization reference | Snowflake | 21.1x | 2026-12-17 price-rolled equity value / latest complete fiscal-year revenue | display only |
+| Hong Kong adjacent | SenseTime | 6.6x | 2026-12-24 price-rolled equity value / LTM 2026H1 revenue | display only |
+| Hong Kong adjacent | PHANCY | 1.2x | 2026-12-24 price-rolled equity value / LTM 2026H1 revenue | display only |
+| Hong Kong adjacent | Wenge AI | 12.1x | 2026-12-24 market equity value / LTM 2026H1 revenue | display only |
+| Commercialization reference | Palantir | 111.8x | 2026-12-24 price-rolled equity value / latest complete fiscal-year revenue | display only |
+| Commercialization reference | Cloudflare | 65.0x | 2026-12-24 price-rolled equity value / latest complete fiscal-year revenue | display only |
+| Commercialization reference | Snowflake | 22.1x | 2026-12-24 price-rolled equity value / latest complete fiscal-year revenue | display only |
 
 Private-lab transaction range: **20.5-39.0x**, median **34.1x** (OpenAI, Anthropic, Mistral). MiniMax, the Hong Kong adjacent group, and the commercialization references are shown to explain market context, not pooled into that range.
 
@@ -65,8 +69,8 @@ Private-lab transaction range: **20.5-39.0x**, median **34.1x** (OpenAI, Anthrop
 
 | Metric | Zhipu | MiniMax |
 |---|---|---|
-| Annualized volatility (daily x sqrt(252)) | **~172%** | ~147% |
-| Pattern | peaked ~HK$2,410; latest HK$510.0 | boom-bust (peaked 1,238; latest 218.8) |
+| Annualized volatility (daily x sqrt(252)) | **~170%** | ~146% |
+| Pattern | peaked ~HK$2,410; latest HK$471.0 | boom-bust (peaked 1,238; latest 258.8) |
 | Beta | bottom-up/comparable **beta ~= 1.6** (60 monthly returns vs SPY through 2026-08-31; 1.55 unlevered median rounded with an early-stage buffer) |
 
 ## Table D5 - Fundamentals (Zhipu, from prospectus, annual report, and interim results; RMB unless noted)
@@ -84,7 +88,7 @@ Private-lab transaction range: **20.5-39.0x**, median **34.1x** (OpenAI, Anthrop
 
 Balance sheet @ 30-Jun-2026: cash RMB 3,993.7M, short-term FVPL investments RMB 506.1M, bank loans RMB 2,224.8M, lease liabilities RMB 379.4M, and positive equity RMB 4,429.6M. The 13-Jul placement added 19.78M shares and HK$31,374.95M of net proceeds after the reporting date. The September placement then raises shares to 487.58809M. Adding its net proceeds and bond net proceeds, less the issue-date bond principal proxy, gives US$6,292.9M pro forma net cash. This excludes undisclosed subsequent cash burn; see data/zhipu_financials_input.csv and the financing discussion in the paper for the approximation and sources.
 
-**Implied market equity value / LTM revenue = 152.2x** (US$31.9B / US$209.5M). The LTM denominator is FY2025 revenue less H1 2025 plus H1 2026, translated at RMB7.1/US$. The US$700M FY2026E estimate remains a DCF assumption and no longer enters the listed-company trading-multiple comparison.
+**Implied market equity value / LTM revenue = 140.6x** (US$29.4B / US$209.5M). The LTM denominator is FY2025 revenue less H1 2025 plus H1 2026, translated at RMB7.1/US$. The US$700M FY2026E estimate remains a DCF assumption and no longer enters the listed-company trading-multiple comparison.
 
 ### September 24 cash-flow disclosure
 
@@ -176,14 +180,14 @@ GLM-5.2 and GLM-5.3 both have complete nine-day [+2,+10] windows as of the origi
 - **SEC filings and company annual reports** (Palantir, Cloudflare, Snowflake) - latest complete fiscal-year revenue for the commercialization-reference cohort.
 - **Official model cards / technical reports** (Z.ai; Hugging Face `zai-org/GLM-4.6`) - architecture, benchmarks.
 - **Hang Seng Indexes Company** announcements - index inclusion / Stock Connect flows.
-- **Tushare `hk_daily`**, with Tencent Finance (Hong Kong), Nasdaq / Yahoo Finance (US), Yahoo Finance (HK), and HKEX day quotes as fallbacks/cross-checks - 2026-12-18 prices and daily series to `data/*.csv`.
+- **Tushare `hk_daily`**, with Tencent Finance (Hong Kong), Nasdaq / Yahoo Finance (US), Yahoo Finance (HK), and HKEX day quotes as fallbacks/cross-checks - 2026-12-24 prices and daily series to `data/*.csv`.
 - News (Caixin, CNBC, SCMP, Bloomberg, Investing.com) - corroboration only.
 
 ## Table D9 - Separate Anthropic IPO model (USD billions)
 
 | Item | Assumption / result | Classification |
 |---|---:|---|
-| Information cutoff / assumed valuation date | 2026-12-18 / 2026-12-31 | different from Zhipu's observed market date |
+| Information cutoff / assumed valuation date | 2026-12-25 / 2026-12-31 | different from Zhipu's observed market date |
 | 2026 revenue anchor | 64 | analyst assumption |
 | 2028 revenue midpoint | 195 | reported 190–200 forecast midpoint |
 | Explicit forecast / terminal start | 2027–2036 / 2037 | year-end discounting |
@@ -206,8 +210,10 @@ Full drivers and sources: [Anthropic comparison](ANTHROPIC_COMPARISON.md). This 
 
 Disclosure review and retrieval limitations: [Git commit history](https://github.com/ericxuzhesheng/Zhipu-AI-Valuation/commits/main/).
 
-Anthropic closed its IPO, full overallotment and US$26.0bn private placement on November 20 US time. Issuer gross proceeds were US$91.58bn from the IPO and US$117.58bn including the placement. Selling shareholders received a separate US$1.96bn gross. Prospectus estimates of issuer net proceeds and net proceeds after RSU withholding are US$117.0bn and US$112.7bn. ANT closed at US$137.50 on December 17, 65.66% above the offer. The pro forma Class A and accounting-outstanding Class N share count implies a US$1,721.5bn equity proxy. [Settlement bridge](eventstudy/anthropic_ipo_settled_bridge.csv). [Pricing scenarios through November 20](eventstudy/anthropic_ipo_priced_bridge.csv).
+Anthropic closed its IPO, full overallotment and US$26.0bn private placement on November 20 US time. Issuer gross proceeds were US$91.58bn from the IPO and US$117.58bn including the placement. Selling shareholders received a separate US$1.96bn gross. Prospectus estimates of issuer net proceeds and net proceeds after RSU withholding are US$117.0bn and US$112.7bn. ANT closed at US$157.05 on December 24, 89.22% above the offer. The pro forma Class A and accounting-outstanding Class N share count implies a US$1,966.2bn equity proxy. [Settlement bridge](eventstudy/anthropic_ipo_settled_bridge.csv). [Pricing scenarios through November 20](eventstudy/anthropic_ipo_priced_bridge.csv).
 
-Nasdaq released its final list at 20:00 EST on December 11 (09:00 Beijing on December 12), confirming ANT will join the Nasdaq-100 before the December 21 open. Russell US inclusion took effect at the December 14 open, with FTSE GEIS inclusion scheduled before the December 21 open. [Nasdaq final list](https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12) · [FTSE Russell notice](https://research.ftserussell.com/products/index-notices/home/getnotice?id=2622567)
+ANT joined the Nasdaq-100 before the December 21 open. Anthropic released Claude Opus 5.6 and Sonnet 5.6 that day at their predecessors’ standard API prices. The US$148.50 close was down 4.24% from December 18. The overlapping announcements preclude attribution. The next prospectus tranche of up to 303 million shares is scheduled for resale eligibility on January 5, 2027. [Nasdaq](https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12) · [Issuer release](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [Prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+
+TeraWulf’s December 16 filing records an interest-sharing agreement on US$5.25bn of notes priced by its subsidiary Raylan Finance. Closing is expected December 28, subject to conditions. At 1.6875% of face, Anthropic’s share would be US$88.59m for a full year outstanding. The workbook isolates this exposure in Inputs D242–D244. The cash bridge excludes the landlord’s principal, and the forecasts include no separate coupon deduction. [Counterparty 8-K](https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-079803/wulf-20261216.htm) · [Closing quote](https://www.nasdaq.com/articles/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-2-trillion)
 
 The December 15 prospectus resale-eligibility ceiling was 303 million shares (174 million Class A and 129 million Class N). ANT closed at US$129.22 that session (+4.88%). Actual sales have not been disclosed. At 12:16 EST on December 16 (01:16 Beijing on December 17), Bloomberg reported talks for roughly US$17bn of chip financing. The financing bridge uses disclosed transactions. [Final prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) · [Bloomberg report](https://news.bloomberglaw.com/tech-and-telecom-law/anthropic-seeks-17-billion-debt-deal-to-buy-nvidia-chips-1)

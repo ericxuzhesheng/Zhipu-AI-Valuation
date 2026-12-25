@@ -17,8 +17,8 @@ from anthropic_ipo_crosscheck import INFORMATION_CUTOFF
 ROOT = Path(__file__).resolve().parents[1]
 PAPER = ROOT / "paper" / "main.tex"
 SUBMISSION_GLOB = "42353012_*.pdf"
-DATA_CUTOFF = 20261218
-US_DATA_CUTOFF = 20261217
+DATA_CUTOFF = 20261224
+US_DATA_CUTOFF = 20261224
 
 
 def fail(message: str) -> None:
@@ -366,14 +366,13 @@ def check_appendix_outputs() -> None:
 
 def check_disclosure_refresh() -> None:
     cutoff = pd.Timestamp(str(DATA_CUTOFF))
-    review = pd.read_csv(ROOT / 'data' / f'disclosure_review_{cutoff:%Y-%m-%d}.csv')
-    if not review['as_of_beijing'].eq(cutoff.strftime('%Y-%m-%d')).all():
-        fail('disclosure review cutoff does not match the market cutoff')
     disclosures = pd.read_csv(ROOT / 'data' / 'anthropic_ipo_disclosures_input.csv')
     anthropic_cutoff = pd.Timestamp(INFORMATION_CUTOFF)
+    if max(DATA_CUTOFF, US_DATA_CUTOFF) > int(anthropic_cutoff.strftime('%Y%m%d')):
+        fail('completed market sessions cannot be later than the information cutoff')
     s1_review = pd.read_csv(ROOT / 'data' / f'disclosure_review_{INFORMATION_CUTOFF}.csv')
-    if not s1_review.as_of_beijing.eq(INFORMATION_CUTOFF).all():
-        fail('S-1 review has a stale Anthropic information cutoff')
+    if s1_review.empty or not s1_review.as_of_beijing.eq(INFORMATION_CUTOFF).all():
+        fail('disclosure review has a stale information cutoff')
     if (pd.to_datetime(disclosures.available_at_beijing, format='mixed') >= anthropic_cutoff + pd.Timedelta(days=1)).any():
         fail('Anthropic inputs contain information beyond the Beijing cutoff')
     latest = disclosures.set_index('metric').loc['Historical IPO equity discussion']
@@ -394,7 +393,13 @@ def check_disclosure_refresh() -> None:
         ROOT / 'anthropic' / '2026-10-11' / 'Anthropic_IPO_Basic_Valuation.xlsx',
         data_only=True, read_only=True,
     )
-    if pd.Timestamp(wb['Inputs']['D8'].value) != anthropic_cutoff:
+    inputs = wb['Inputs']
+    face = float(disclosures.set_index('metric').loc['Raylan note principal', 'value'])
+    rate = float(disclosures.set_index('metric').loc['Anthropic share of Raylan coupon', 'value'])
+    for row, value in [(242, face), (243, rate), (244, face * rate)]:
+        if abs(float(inputs[f'D{row}'].value) - value) > 1e-8:
+            fail(f'Anthropic interest exposure does not reconcile at Inputs D{row}')
+    if pd.Timestamp(inputs['D8'].value) != anthropic_cutoff:
         fail('Anthropic workbook has a stale research cutoff')
     for cell, metric in [
         ('D8', 'DCF EV (USD bn)'),

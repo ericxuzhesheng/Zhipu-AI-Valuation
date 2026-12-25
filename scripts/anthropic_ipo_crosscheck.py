@@ -1,6 +1,6 @@
 """Reproduce the user's companion Anthropic IPO model as a separate comparison.
 
-USD billions; Anthropic information cutoff 2026-12-18; assumed valuation date 2026-12-31.
+USD billions; Anthropic information cutoff 2026-12-25; assumed valuation date 2026-12-31.
 Model assumptions are not company guidance or a completed funding transaction.
 """
 from pathlib import Path
@@ -16,7 +16,7 @@ FORWARD_MULTIPLE = 10.0
 DISCLOSURES = pd.read_csv(ROOT / 'data/anthropic_ipo_disclosures_input.csv').set_index('metric')
 IPO_BENCHMARK = float(DISCLOSURES.loc['Historical IPO equity discussion', 'value'])
 NET_CASH_ASSUMPTION = 0.0
-INFORMATION_CUTOFF = '2026-12-18'
+INFORMATION_CUTOFF = '2026-12-25'
 S1_FINANCIALS = pd.read_csv(ROOT / 'data/anthropic_s1_financials_input.csv').set_index('period')
 S1_BALANCE = pd.read_csv(ROOT / 'data/anthropic_s1_balance_input.csv').set_index('metric')
 
@@ -179,6 +179,9 @@ def main():
     _, historical = calculate(ipo_benchmark=2000)
     payload = dict(offer=offer.to_dict(), pricing=pricing.to_dict(), priced=priced.to_dict(orient='records'),
         settlementInputs=settlement_inputs, settlement=settlement,
+        raylanFace=DISCLOSURES.loc['Raylan note principal','value'],
+        raylanRate=DISCLOSURES.loc['Anthropic share of Raylan coupon','value'],
+        raylanSource=DISCLOSURES.loc['Raylan note principal','source_url'],
         cutoff=INFORMATION_CUTOFF, dcf=summary['DCF EV (USD bn)'],
         requiredMargin=summary['Required terminal EBIT margin at benchmark'],
         historicalMargin=historical['Required terminal EBIT margin at benchmark'],

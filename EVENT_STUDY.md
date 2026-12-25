@@ -21,7 +21,7 @@ events:
 |---|---:|---|
 | 2026-02-09 to 02-11 | +36% | **GLM-5** launch |
 | 2026-04-01 | +32% | run-up *into* **GLM-5.1** (leakage) |
-| 2026-06-15 | +33% | **GLM-5.2** launch (first trading day after 06-13) |
+| 2026-06-15 | +57% | **GLM-5.2** launch (first trading day after 06-13) |
 | 2026-08-14 | -4% | **GLM-5.3** launch after a +26.5% mean-adjusted leakage window |
 | 2026-02-20 / 05-13 | +43% / +37% | **non-capability: index/flow** (Hang Seng Tech inclusion + Stock Connect anticipation) |
 
@@ -82,16 +82,16 @@ The 31 August boundary also prevents a tempting causal mistake. Zhipu rose 9.63%
 
 *Inputs: market prices through 2026-08-31 for the core Zhipu/MiniMax series in `data/`; CAR tables to `eventstudy/car_robustness.csv`; charts to `figures/`.*
 
-## December 18 supplementary cutoff
+## December 24 supplementary cutoff
 
-The five core releases and block bootstrap retain the August 31 sample end. The GLM-5.4 Coding Plan, provisional AutoClaw, Wenge repurchase proposal and issuance circular, and MiniMax M4 launch each have two reaction and nine drift observations.
+The original five releases and block bootstrap still end on August 31. The M4 launch, MFlashKV and ZCode 4.2.0 windows have nine drift observations each. M4 Highspeed has six, US hosting and Wenge’s vote have three each, and Zhipu’s December awards have two. [Supplementary windows](eventstudy/october_window_update.csv)
 
-MiniMax announced M4 after the December 3 close. The December 4 launch window has a two-session peer-adjusted reaction of +31.56 percentage points. MFlashKV was announced December 7 at 11:35 Beijing, overlapping the launch, HSCEI additions and MiniMax Partner Day. Its two-session peer-adjusted reaction is +2.15 points, with eight of nine drift sessions observed. The date-only ZCode 4.2.0 release with M4 support has two reaction and seven drift observations.
+The December 2 GLM-5.4 API listing corrects the previous availability check. The official log gives the date. A 12:54 Beijing report places the news before the close, so December 2 is provisional. The two-session peer-adjusted reaction was −22.03 percentage points, overlapping AutoClaw and the M4 launch in its drift window.
 
-M4 Highspeed was announced December 14 at 23:07 Beijing, setting day 0 to December 15. It has two reaction and two drift observations. MiniMax announced US partner hosting at 16:26 on December 17. Wenge disclosed shareholder approval of repurchase and issuance mandates at 17:19 the same day. Both windows begin on December 18 and have one reaction observation and no drift. The partial windows remain labelled in the supplementary results. [Supplementary results](eventstudy/october_window_update.csv) · [Source review](data/disclosure_review_2026-12-18.csv)
+The December 3 after-close M4 announcement starts December 4. Its two-session peer-adjusted reaction was +31.56 points, and the overlapping December 7 MFlashKV window recorded +2.15 points. Both have nine drift observations. Index changes and MiniMax Partner Day overlap these dates.
 
-The Hong Kong exchange published Zhipu’s award notice at 21:48 Beijing on December 18, after the 17:30 snapshot. The awards cover 840,964 H shares and are subject to acceptance and vesting. The issued-share basis remains 487,588,090. December 21 is the first scheduled reaction session, with zero reaction and drift observations at the current market cutoff. [HKEX award notice](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801705.pdf)
+The 21:48 December 18 Zhipu award notice first enters December 21. Its two-session peer-adjusted reaction was −7.81 points. The December 22 MiniMax EDA announcement at 12:11 Beijing falls inside the second session. Its own two-session peer-adjusted reaction was +18.73 points with just one drift observation. Both windows also overlap the M4 hosting rollout.
 
-Nasdaq released its final list at 20:00 EST on December 11 (09:00 Beijing on December 12), confirming ANT will join the Nasdaq-100 before the December 21 open. Russell US inclusion took effect at the December 14 open, with FTSE GEIS inclusion scheduled before the December 21 open. [Nasdaq final list](https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12) · [FTSE Russell notice](https://research.ftserussell.com/products/index-notices/home/getnotice?id=2622567)
+GLM-5.4 repository updates and the public post at 23:49 on December 23 followed the Hong Kong close. The December 24 half-session supplied a single raw return of +4.07% and a peer-adjusted observation of −3.32 points. The second reaction and all drift observations are pending. These overlapping returns do not isolate a product effect. [Source review](data/disclosure_review_2026-12-25.csv) · [HKEX calendar](https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_CLR_047_2026.pdf)
 
-The December 15 prospectus resale-eligibility ceiling was 303 million shares (174 million Class A and 129 million Class N). ANT closed at US$129.22 that session (+4.88%). Actual sales have not been disclosed. At 12:16 EST on December 16 (01:16 Beijing on December 17), Bloomberg reported talks for roughly US$17bn of chip financing. The financing bridge uses disclosed transactions. [Final prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) · [Bloomberg report](https://news.bloomberglaw.com/tech-and-telecom-law/anthropic-seeks-17-billion-debt-deal-to-buy-nvidia-chips-1)
+ANT joined the Nasdaq-100 before the December 21 open. Anthropic released Claude Opus 5.6 and Sonnet 5.6 that day at their predecessors’ standard API prices. The US$148.50 close was down 4.24% from December 18. The overlapping announcements preclude attribution. The next prospectus tranche of up to 303 million shares is scheduled for resale eligibility on January 5, 2027. [Nasdaq](https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12) · [Issuer release](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [Prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)

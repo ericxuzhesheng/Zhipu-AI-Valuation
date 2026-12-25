@@ -17,7 +17,7 @@ if (process.argv.includes('--inspect')) {
   inputs.getRange('D8').values = [[new Date(`${expected.cutoff}T00:00:00Z`)]];
   inputs.getRange('C3').values = [['USD billions. Information cutoff: ' + expected.cutoff + ', 17:30 Beijing.']];
   valuation.getRange('C3').values = [['USD billions. ' + expected.cutoff + ' snapshot. Assumed DCF date: 31 Dec 2026.']];
-  inputs.getRange('F8').values = [['IPO settlement and Nasdaq close below [S29/S30]. See the current disclosure ledger for index milestones.']];
+  inputs.getRange('F8').values = [['IPO settlement [S30] and latest ANT quote [S31] below. See the disclosure ledger for index milestones.']];
   inputs.getRange('F12').values = [['Zero remains a Dec-2026 assumption. September liquidity and debt sensitivities appear below.']];
   inputs.getRange('F16').values = [['IPO and placement closed. Gross proceeds and net estimates appear below.']];
   inputs.getRange('F18').values = [['Prospectus pro forma A and N share counts are shown below.']];
@@ -222,10 +222,33 @@ if (process.argv.includes('--inspect')) {
   inputs.getRange('C227:F231').values = settledMetrics.map((metric, i) =>
     [metric, expected.settlementInputs[metric], i===4?'USD/share':'shares', 'S30']);
   inputs.getRange('D227:D230').setNumberFormat('#,##0');
-  inputs.getRange('C232:F232').values = [['Latest Nasdaq close',settlement.close,'USD/share','S29']];
-  inputs.getRange('C233:F233').values = [['US trade date',settlement.market_date,null,'S29']];
+  inputs.getRange('C232:F232').values = [['Latest Nasdaq close',settlement.close,'USD/share','S31']];
+  inputs.getRange('C233:F233').values = [['US trade date',settlement.market_date,null,'S31']];
   inputs.getRange('C235').values = [['S30. 8-K filed Nov25 at 16:10:29 EST, Items 3.02 and 8.01.']];
   inputs.getRange('C236').values = [['https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm']];
+  inputs.getRange('C238:C239').copyFrom(inputs.getRange('C235:C236'), 'all');
+  inputs.getRange('C238:C239').values = [
+    ['S31. Yahoo Finance ANT, regular session. See dated market manifest for close verification.'],
+    ['https://query1.finance.yahoo.com/v8/finance/chart/ANT']
+  ];
+  // The landlord is the borrower. Isolate the tenant's contingent interest share from the DCF.
+  inputs.getRange('C241:H241').copyFrom(inputs.getRange('C226:H226'), 'all');
+  inputs.getRange('C241:H241').values = [['Raylan notes: contingent annual cost if settled',null,null,null,null,null]];
+  inputs.getRange('C242:F244').copyFrom(inputs.getRange('C227:F229'), 'all');
+  inputs.getRange('C242:F244').values = [
+    ['Raylan principal',expected.raylanFace,'USD m','S32'],
+    ['Anthropic coupon share',expected.raylanRate,'rate on face','S32'],
+    ['Annual cost at full face',null,'USD m','S32']
+  ];
+  inputs.getRange('D244').formulas = [['=D242*D243']];
+  inputs.getRange('D242').setNumberFormat('#,##0');
+  inputs.getRange('D243').setNumberFormat('0.0000%');
+  inputs.getRange('D244').setNumberFormat('#,##0.00');
+  inputs.getRange('C246:C247').copyFrom(inputs.getRange('C235:C236'), 'all');
+  inputs.getRange('C246:C247').values = [
+    ['S32. TeraWulf 8-K, 16 Dec 2026. Conditional Dec28 closing. Separate from DCF and net debt.'],
+    [expected.raylanSource]
+  ];
   valuation.getRange('C184:H200').format = { font: { name: 'Arial', size: 10 }, rowHeight: 24 };
   valuation.getRange('C184:H184').copyFrom(valuation.getRange('C165:H165'), 'all');
   valuation.getRange('C184:H184').values = [['Settled IPO and public equity comparison',null,null,null,null,null]];
@@ -264,6 +287,7 @@ if (process.argv.includes('--inspect')) {
     ['D193','close_return_from_ipo'],['D195','equity_proxy_usdbn'],['D198','financing_adjusted_dcf_equity_usdbn']]) {
     close(valuation.getRange(cell).values[0][0], settlement[metric], metric);
   }
+  close(inputs.getRange('D244').values[0][0], expected.raylanFace * expected.raylanRate, 'Annual coupon exposure');
   close(valuation.getRange('D8').values[0][0], expected.dcf, 'DCF');
   close(valuation.getRange('D10').values[0][0], 1500, 'IPO benchmark');
   close(valuation.getRange('D61').values[0][0], expected.requiredMargin, 'Reverse margin');

@@ -78,6 +78,7 @@ def main():
         ('Zhipu','02513.HK','GLM-5.4 Coding Plan availability','2026-11-23','capability_release','Zhipu_KnowledgeAtlas_daily.csv','MiniMax_daily.csv'),
         ('Wenge AI','01956.HK','Proposed H-share buyback after close','2026-11-27','capital_allocation','WengeAI_daily.csv','Zhipu_KnowledgeAtlas_daily.csv'),
         ('Wenge AI','01956.HK','Issue mandate and EGM circular after close','2026-12-01','capital_allocation','WengeAI_daily.csv','Zhipu_KnowledgeAtlas_daily.csv'),
+        ('Zhipu','02513.HK','GLM-5.4 public API','2026-12-02','api_release','Zhipu_KnowledgeAtlas_daily.csv','MiniMax_daily.csv'),
         ('Zhipu','02513.HK','GLM-5.4 in AutoClaw','2026-12-03','developer_tool','Zhipu_KnowledgeAtlas_daily.csv','MiniMax_daily.csv'),
         ('MiniMax','00100.HK','M4 availability','2026-12-04','foundation_model','MiniMax_daily.csv','Zhipu_KnowledgeAtlas_daily.csv'),
         ('MiniMax','00100.HK','MFlashKV source release','2026-12-07','inference_infrastructure','MiniMax_daily.csv','Zhipu_KnowledgeAtlas_daily.csv'),
@@ -86,6 +87,8 @@ def main():
         ('MiniMax','00100.HK','M4 US hosting after close','2026-12-18','api_distribution','MiniMax_daily.csv','Zhipu_KnowledgeAtlas_daily.csv'),
         ('Wenge AI','01956.HK','Repurchase and issuance mandates approved after close','2026-12-18','capital_allocation','WengeAI_daily.csv','Zhipu_KnowledgeAtlas_daily.csv'),
         ('Zhipu','02513.HK','December share awards after close','2026-12-21','share_award','Zhipu_KnowledgeAtlas_daily.csv','MiniMax_daily.csv'),
+        ('MiniMax','00100.HK','M4 EDA partnerships','2026-12-22','enterprise_distribution','MiniMax_daily.csv','Zhipu_KnowledgeAtlas_daily.csv'),
+        ('Zhipu','02513.HK','GLM-5.4 weights after close','2026-12-24','model_weights','Zhipu_KnowledgeAtlas_daily.csv','MiniMax_daily.csv'),
     ]]
     supplement = event_panel.event_panel_rows(events)
     supplement.loc[supplement.drift_days.eq(0), ['drift_mean', 'drift_peer']] = None
@@ -103,6 +106,9 @@ def main():
     supplement.loc[supplement.event.eq('M4 US hosting after close'), 'source_type'] = 'Official Dec17 16:26 Beijing; first subsequent close Dec18'
     supplement.loc[supplement.event.eq('Repurchase and issuance mandates approved after close'), 'source_type'] = 'HKEX Dec17 17:19 Beijing; first subsequent close Dec18; shareholder approval'
     supplement.loc[supplement.event.eq('December share awards after close'), 'source_type'] = 'HKEX Dec18 21:48 Beijing; first subsequent scheduled session Dec21; conditional employee awards'
+    supplement.loc[supplement.event.eq('GLM-5.4 public API'), 'source_type'] = 'Official Dec2 date; public by 12:54 Beijing via East Money; provisional window overlaps AutoClaw and M4'
+    supplement.loc[supplement.event.eq('M4 EDA partnerships'), 'source_type'] = 'MiniMax Dec22 12:11 Beijing; midday release overlaps hosting and Zhipu awards'
+    supplement.loc[supplement.event.eq('GLM-5.4 weights after close'), 'source_type'] = 'Official Dec23 23:49 Beijing post; repository commits also after close; first following half-session Dec24'
     supplement['reaction_full'] = supplement.reaction_days.eq(2)
     supplement.insert(0,'data_cutoff',DATE)
     supplement.to_csv(ROOT/'eventstudy/october_window_update.csv',index=False)

@@ -9,7 +9,7 @@
 <p align="center">
   <strong>Zhesheng Xu（许哲圣）</strong><br>
   Corporate Finance Final Project<br>
-  <strong>信息截止 / Information cutoff</strong> 2026-12-18 · <strong>行情 / Prices</strong> HK 2026-12-18 · US 2026-12-17
+  <strong>信息截止 / Information cutoff</strong> 2026-12-25 · <strong>行情 / Prices</strong> HK 2026-12-24 · US 2026-12-24
 </p>
 
 <p align="center">
@@ -26,9 +26,9 @@
 
 ### 项目概览
 
-这个项目从一个具体的估值难题开始。智谱 AI 于 2026 年 1 月 8 日成为全球首家上市的基础模型公司。12 月 18 日收盘，公司市值约为 319 亿美元。8 月 31 日收盘后发布的半年业绩显示，H1 收入同比增长 399.7% 至人民币 9.54 亿元，开放平台与 API 已占收入的 86.5%。商业化正在加速，但经营亏损仍扩大至人民币 21.47 亿元，经调整净亏损也同比扩大 12.1%。研究重点随之落在市场为这种增长预付了多少。
+这个项目从一个具体的估值难题开始。智谱 AI 于 2026 年 1 月 8 日成为全球首家上市的基础模型公司。12 月 24 日收盘，公司市值约为 294 亿美元。8 月 31 日收盘后发布的半年业绩显示，H1 收入同比增长 399.7% 至人民币 9.54 亿元，开放平台与 API 已占收入的 86.5%。商业化正在加速，但经营亏损仍扩大至人民币 21.47 亿元，经调整净亏损也同比扩大 12.1%。研究重点随之落在市场为这种增长预付了多少。
 
-我把披露事实与预测假设分开。公司没有提供全年收入指引；FY2026E 的 7 亿美元来自 H1 实际收入和 8 月经营节奏，属于模型估计。2026 年经营利润率取 −100%，较 H1 的 −225% 假定了明显改善。在此基础上，我用 CAPM/WACC、三情景 DCF、反向 DCF 与分层可比估值交叉检验。概率加权 DCF 约为每股 HK$116，12 月 18 日收盘价为 HK$510.0。反向 DCF 显示，若要支撑现价，2035 年收入需接近 368 亿美元。
+我把披露事实与预测假设分开。公司没有提供全年收入指引；FY2026E 的 7 亿美元来自 H1 实际收入和 8 月经营节奏，属于模型估计。2026 年经营利润率取 −100%，较 H1 的 −225% 假定了明显改善。在此基础上，我用 CAPM/WACC、三情景 DCF、反向 DCF 与分层可比估值交叉检验。概率加权 DCF 约为每股 HK$116，12 月 24 日收盘价为 HK$471.0。反向 DCF 显示，若要支撑现价，2035 年收入需接近 335 亿美元。
 
 估值结果说明市场预期有多高，事件研究继续考察价格怎样吸收新信息。我把模型发布和榜单跃升定义为“能力惊喜”，独立确定五个 GLM 事件日期，再用 MiniMax 做同业调整。五次事件的原始两日平均反应为 13.7%，同业调整后为 15.3%，后者位于区块 bootstrap 零假设分布的第 99.2 百分位。后续同业调整漂移虽为 16.8%，仍落在该零假设分布的 95% 区间内，持续漂移尚未得到统计支持。
 
@@ -87,25 +87,27 @@
 
 ### 本期走势与产品信任
 
-9 月 30 日至 12 月 18 日，智谱从 HK$641 降至 HK$510.0（−20.44%），MiniMax 从 HK$250.2 降至 HK$218.8（−12.55%），中科闻歌从 HK$63.85 降至 HK$42.14（−34.00%）。三者相对 8 月末仍分别回撤 57.32%、37.31% 和 51.00%。价格变化不能单独识别能力、融资或产品信任的因果作用。
+9 月 30 日至 12 月 24 日，智谱从 HK$641 降至 HK$471.0（−26.52%），MiniMax 从 HK$250.2 升至 HK$258.8（+3.44%），中科闻歌从 HK$63.85 降至 HK$35.10（−45.03%）。三者相对 8 月末仍分别回撤 60.59%、25.85% 和 59.19%。价格变化不能单独识别能力、融资或产品信任的因果作用。
 
 10 月 2 日港交所月报确认智谱总股本为 487,588,090 股。9 月 30 日盘后公告授予 1,222,934 股奖励，尚未归属，九月未因此发行新股；10 月 9 日盘后仅补充绩效条件。已发行股本及原现金桥保留，未把尚未归属奖励直接当作新增已发行股份。
 
-GLM-5.4 Coding Plan、AutoClaw 和 MiniMax M4 主发布窗口均已有两日反应及九日漂移。MFlashKV 窗口有两日反应及八日漂移，ZCode 4.2.0 接入 M4 的窗口有两日反应及七日漂移。12 月 7 日同时有恒生国企指数纳入、MiniMax 开放日及 MFlashKV 源码公告。原五事件与 bootstrap 样本截止 8 月 31 日。[披露核验](data/disclosure_review_2026-12-18.csv)
+智谱官方更新记录显示 GLM-5.4 API 于 12 月 2 日上线，前期引用的首发博客只反映最初安排，现已补录 API 窗口。12 月 23 日港股收盘后，智谱公布模型权重。许可第 2 条要求符合条件的模型即服务（MaaS）企业在商用前通过智谱安全审查，门槛为被许可方及关联方任意连续 12 个月合计收入超过 10 亿美元。12 月 24 日半日市是首个反应日，第二日反应和漂移均待观察。[智谱更新记录](https://docs.bigmodel.cn/cn/update/new-releases) · [权重提交](https://huggingface.co/zai-org/GLM-5.4/commits/main) · [许可全文](https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE)
+
+MiniMax 于 12 月 22 日 12:11（北京时间）公布与四家电子设计自动化（EDA）公司的合作及 M4 联合设计验证。该窗口已有两日反应和一日漂移，叠加美国托管和智谱员工奖励公告。公司未列出合同金额、M4 付费调用量或实际收入，本期保留原经营预测。[公司公告](https://www.minimax.io/blog/eda-chip-design) · [API 与订阅核验](data/disclosure_review_2026-12-25.csv)
 
 MiniMax 于 12 月 14 日 23:07 发布 M4 Highspeed，17 日 16:26 公布美国合作方托管服务，均晚于港股收盘。每百万输入／输出／缓存读取的挂牌费率，海外 Highspeed 为 US$1.60／6.20／0.10，美国托管标准版为 US$1.20／4.65／0.075、Highspeed 为 US$2.40／9.30／0.15，国内 Highspeed 为人民币 10／40／0.60。新增服务走按量付费 API，常规 M4 仍有订阅渠道。M4 权重与权重许可仍待发布，实际付费使用及收入尚无新披露。[海外费率](https://platform.minimax.io/docs/pricing/overview) · [国内费率](https://platform.minimax.cn/docs/pricing/overview) · [官方模型仓库](https://github.com/MiniMax-AI/MiniMax-M4)
 
 M4 已通过 API、M Plan 和 MiniMax Code 提供。每百万 token 的输入／输出／缓存读取挂牌价为海外 US$0.80／3.10／0.05、国内 ¥5／20／0.30。MFlashKV 开放的是推理组件源码，采用 MIT 许可。估值继续采用披露的实际收入，后续跟踪付费使用和推理成本。[国内费率](https://platform.minimax.cn/docs/pricing/overview) · [海外费率](https://platform.minimax.io/docs/pricing/overview) · [官方仓库](https://github.com/MiniMax-AI/MiniMax-M4)
 
-闻歌 12 月 17 日 17:19 披露股东通过回购及发行授权，上限分别为 10% 和 20%，会议日 H 股 174,436,207 股。11 月 26 日公告的最多 HK$1 亿回购计划与本次授权分别跟踪。表决结果另列 12 月 18 日起的窗口，现有一日反应。[港交所表决结果](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121700656.pdf) [补充窗口](eventstudy/october_window_update.csv)
+闻歌 12 月 17 日 17:19 披露股东通过回购及发行授权，上限分别为 10% 和 20%，会议日 H 股 174,436,207 股。11 月 26 日公告的最多 HK$1 亿回购计划与本次授权分别跟踪。表决结果另列 12 月 18 日起的窗口，现有两日反应和三日漂移。[港交所表决结果](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121700656.pdf) [补充窗口](eventstudy/october_window_update.csv)
 
-12 月 18 日 21:48，智谱披露授予员工奖励，涉及 840,964 股 H 股，受承授及归属条件约束。原快照为北京时间 17:30。本次盘后补录沿用 487,588,090 股已发行股本，事件窗口从 12 月 21 日起，当前反应与漂移均为零个观测。[港交所公告](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801705.pdf)
+12 月 18 日 21:48，智谱披露授予员工奖励，涉及 840,964 股 H 股，受承授及归属条件约束。估值沿用已发行股本 487,588,090 股。12 月 21 日起已有两日反应和两日漂移。[港交所公告](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801705.pdf)
 
 智谱 11 月 10 日 19:05 公告拟回购最多 HK$40 亿、股数不超过已发行股份 1%。这是意向，未据此扣减现金或股本，也不用于解释当天收盘。回购窗口从 11 月 11 日起单列。
 
 ### 估值结论
 
-行情更新至 12 月 18 日；原经营预测与 8 月末 beta 保留。九月配售已于 16 日完成，可转债于 18 日发行，股本升至 4.876 亿股。现金桥扣除六月受限资金，再加上两笔融资净款，同时扣除约 US$3,000.64m 的可转债发行时点本金代理值，得到 US$6,292.9m。该债务代理值按美元总款除以 100.5% 发行价计算，并非公允价值；净现金桥也未扣除未披露的期后消耗。WACC 保留 13.5%，汇率假设 HK$7.8/US$、RMB7.1/US$。活公式见 [`model/valuation_model.xlsx`](model/valuation_model.xlsx)，十年完整 Base Case 见论文附录 B。
+行情更新至 12 月 24 日；原经营预测与 8 月末 beta 保留。九月配售已于 16 日完成，可转债于 18 日发行，股本升至 4.876 亿股。现金桥扣除六月受限资金，再加上两笔融资净款，同时扣除约 US$3,000.64m 的可转债发行时点本金代理值，得到 US$6,292.9m。该债务代理值按美元总款除以 100.5% 发行价计算，并非公允价值；净现金桥也未扣除未披露的期后消耗。WACC 保留 13.5%，汇率假设 HK$7.8/US$、RMB7.1/US$。活公式见 [`model/valuation_model.xlsx`](model/valuation_model.xlsx)，十年完整 Base Case 见论文附录 B。
 
 | 情景 | 收入 CAGR 2026 至 2035 | 终期利润率 | 股权价值 | 每股（HK$） |
 |---|---|---|---|---|
@@ -113,13 +115,13 @@ M4 已通过 API、M Plan 和 MiniMax Code 提供。每百万 token 的输入／
 | 中性 (p=0.45) | 31% | 28% | $6.3B | 102 |
 | 乐观 (p=0.20) | 47% | 35% | $15.9B | 255 |
 | **概率加权** | N/A | N/A | **$7.3B** | **116** |
-| *市价 (2026-12-18，收盘)* | N/A | N/A | *$31.9B* | *510.0* |
+| *市价 (2026-12-24，收盘)* | N/A | N/A | *$29.4B* | *471.0* |
 
-**反向 DCF** 固定 FY2026E 收入后重新求解增长路径。要支撑现价，2035 年收入需接近 **US$368 亿**，对应 2026 至 2035 年约 **55.3%** 的年复合增速。这项结果只用于呈现市价隐含条件。敏感性分析中，10% WACC 与 50% 终期利润率对应约 US$109 亿收入，15% WACC 与 40% 利润率对应约 US$527 亿；隐含收入对折现率与利润率假设很敏感。
+**反向 DCF** 固定 FY2026E 收入后重新求解增长路径。要支撑现价，2035 年收入需接近 **US$335 亿**，对应 2026 至 2035 年约 **53.7%** 的年复合增速。这项结果只用于呈现市价隐含条件。敏感性分析中，10% WACC 与 50% 终期利润率对应约 US$98 亿收入，15% WACC 与 40% 利润率对应约 US$481 亿；隐含收入对折现率与利润率假设很敏感。
 
-**分层可比** 对两家上市基础模型公司采用同一规则：2026 年 12 月 18 日市值除以截至 2026H1 的 LTM 实际收入。智谱 LTM 收入为人民币 14.87 亿元（FY2025 减 2025H1、再加 2026H1），按 RMB7.1/US$ 折合 US$209.5M，对应 **152.2×**；MiniMax LTM 收入为 US$165.2M，对应 **59.9×**。
+**分层可比** 对两家上市基础模型公司采用同一规则：2026 年 12 月 24 日市值除以截至 2026H1 的 LTM 实际收入。智谱 LTM 收入为人民币 14.87 亿元（FY2025 减 2025H1、再加 2026H1），按 RMB7.1/US$ 折合 US$209.5M，对应 **140.6×**；MiniMax LTM 收入为 US$165.2M，对应 **70.8×**。
 
-OpenAI、Anthropic 与 Mistral 的私有交易参照更接近基础模型实验室的业务形态，因此它们构成 football field 的核心交易区间。倍数落在 **20.5 至 39.0×**，中位数为 **34.1×**；由于私企只能取得同期收入 run-rate，这组交易参照仍单独应用于智谱 FY2026E，得到每股约 HK$230 至 437，区间上端低于 HK$510.0 收盘价。统一 LTM 口径后，MiniMax 倍数对应智谱约 HK$200.6，较市价低 60.7%。智谱的收入倍数约为 MiniMax 的 2.54 倍。
+OpenAI、Anthropic 与 Mistral 的私有交易参照更接近基础模型实验室的业务形态，因此它们构成 football field 的核心交易区间。倍数落在 **20.5 至 39.0×**，中位数为 **34.1×**；由于私企只能取得同期收入 run-rate，这组交易参照仍单独应用于智谱 FY2026E，得到每股约 HK$230 至 437，区间上端低于 HK$471.0 收盘价。统一 LTM 口径后，MiniMax 倍数对应智谱约 HK$237.3，较市价低 49.6%。智谱的收入倍数约为 MiniMax 的 1.99 倍。
 
 SenseTime、Phancy 和中科闻歌放在港股邻近组。Palantir、Cloudflare 和 Snowflake 放在商业化参照组。它们能帮助读者判断港股 AI 资产和成熟 AI 软件的估值位置，商业模式与收入结构却和基础模型实验室差别很大，因此不参与核心中位数。逐行口径、估值日和来源见 [`data/valuation_comps.csv`](data/valuation_comps.csv)。
 
@@ -127,15 +129,17 @@ SenseTime、Phancy 和中科闻歌放在港股邻近组。Palantir、Cloudflare 
 
 ### Anthropic 商业化与估值方法对照
 
-Anthropic 对照模型的信息复核截止 12 月 18 日，估值日仍假设为 2026 年 12 月 31 日。2028 年收入预测中点 US$195bn 与 10× 假设倍数对应 US$1.95tn EV；12% WACC、3% 永续增长下，原经营路径的 DCF EV 为 US$788.5bn。
+Anthropic 对照模型的信息复核截止 12 月 25 日，估值日仍假设为 2026 年 12 月 31 日。2028 年收入预测中点 US$195bn 与 10× 假设倍数对应 US$1.95tn EV；12% WACC、3% 永续增长下，原经营路径的 DCF EV 为 US$788.5bn。
 
 最新披露已纳入：Q3 收入由修订 S-1/A 确认为 US$16.956bn；历史 IPO 投资者讨论值约 US$1.5tn，保留为情景比较基准。此前 US$2tn 保留为历史压力情景。年度 US$64bn 仍是分析者假设，按 S-1/A 披露的前三季度收入计算，Q4 需达 US$30.758bn 才能实现。当前 DCF 比 US$1.5tn 低 47.4%，固定原路径所需终期 EBIT 利润率约 79.5%。
 
 5 月已完成的 US$965bn 融资仍留在原私募可比组。10 月公告与正式招股书披露公益基金的股权安排；21 日 Duet 研究预览、22 日 Google Cloud 渠道扩展与 Agent Skills 捐赠补充商业化和治理背景。10 月 22 日 Reuters 报道的 US$1.5tn 是历史比较情景；经营预测不据此提高。10 月 26 日公开 S-1 已纳入 Anthropic 独立底稿；H1 收入 US$16.286bn、经营亏损 US$0.693bn、经营现金流 US$3.929bn。11 月 2 日 S-1/A 已替换 Q3 媒体估计；前三季度收入 US$33.242bn，经营亏损 US$1.260bn，经营现金流 US$6.569bn。九月现金桥已更新，全年经营预测未上调。来源、报道时区及限制见[Git 提交历史](https://github.com/ericxuzhesheng/Zhipu-AI-Valuation/commits/main/)及[Anthropic 对照说明](ANTHROPIC_COMPARISON.md)。
 
-Anthropic 于美国当地 11 月 20 日完成 IPO、全额超额配售和 US$26.0bn 并行私募。公司 IPO 毛款 US$91.58bn，含私募合计 US$117.58bn，售股股东另得 US$1.96bn。招股书估计公司净款 US$117.0bn，扣预计 RSU 代扣款后约 US$112.7bn。ANT 12 月 17 日收 US$137.50，较发行价高 65.66%。以招股书列示的 A 股和会计口径 N 股加全额超配推算，股权价值约 US$1,721.5bn。 [交割与行情对账](eventstudy/anthropic_ipo_settled_bridge.csv)
+Anthropic 于美国当地 11 月 20 日完成 IPO、全额超额配售和 US$26.0bn 并行私募。公司 IPO 毛款 US$91.58bn，含私募合计 US$117.58bn，售股股东另得 US$1.96bn。招股书估计公司净款 US$117.0bn，扣预计 RSU 代扣款后约 US$112.7bn。ANT 12 月 24 日收 US$157.05，较发行价高 89.22%。以招股书列示的 A 股和会计口径 N 股加全额超配推算，股权价值约 US$1,966.2bn。 [交割与行情对账](eventstudy/anthropic_ipo_settled_bridge.csv)
 
-纳斯达克 12 月 11 日 20:00 美东时间（北京时间 12 月 12 日 09:00）发布完整名单，ANT 将于 12 月 21 日开盘前纳入 Nasdaq-100。富时罗素美国指数纳入已于 12 月 14 日开盘生效，FTSE GEIS 排定 12 月 21 日开盘生效。[纳斯达克最终名单](https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12) · [富时罗素公告](https://research.ftserussell.com/products/index-notices/home/getnotice?id=2622567)
+12 月 21 日，ANT 纳入 Nasdaq-100，Claude Opus 5.6 和 Sonnet 5.6 同日上线，基础 API 挂牌价沿用前代。ANT 当日收 US$148.50，较前收跌 4.24%。指数调整与产品发布重叠，无法从单日涨跌拆出各自影响。下一批最多 3.03 亿股计划于 2027 年 1 月 5 日取得转售资格。[纳斯达克](https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12) · [公司发布](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [正式招股书](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+
+补核 TeraWulf 于美东 12 月 16 日 17:06:54（北京时间 17 日 06:06:54）提交的 8-K。其子公司 Raylan Finance 为 52.5 亿美元票据定价，交割预计在 12 月 28 日，仍有先决条件。按约定，Anthropic 承担本金的 1.6875% 年息，若全额交割并存续一年，约为 **8,859 万美元**。这笔本金属于项目借款人。底稿在 Inputs 表 D242–D244 单列年化测算，现金桥和经营预测沿用原假设。此前报道的 170 亿美元芯片融资仍在单独跟踪。[交易对手 8-K](https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-079803/wulf-20261216.htm) · [行情核对](https://www.nasdaq.com/articles/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-2-trillion)
 
 招股书所列 12 月 15 日转售资格涉及最多 3.03 亿股（A 股 1.74 亿、N 股 1.29 亿）。ANT 当日收 US$129.22（+4.88%），实际出售数量未见披露。彭博于美东 12 月 16 日 12:16（北京时间 12 月 17 日 01:16）报道约 US$17bn 芯片融资洽谈。截至本期未见相应交割披露，融资桥沿用已披露交易。[正式招股书](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) · [彭博报道](https://news.bloomberglaw.com/tech-and-telecom-law/anthropic-seeks-17-billion-debt-deal-to-buy-nvidia-chips-1)
 
@@ -171,15 +175,15 @@ MiniMax 的主线事件现补齐 M2.5（2 月 12 日）、M2.7 和 M3。H3（7 �
 
 ### 港股 AI 参照公司
 
-截至 2026 年 10 月 23 日，港股 AI 参照公司可按业务分为基础模型实验室和企业 AI 平台。
+截至 2026 年 12 月 24 日，港股 AI 参照公司可按业务分为基础模型实验室和企业 AI 平台。
 
 | 公司 | 代码 | 定位 | 上市表现 |
 |---|---|---|---|
-| 智谱AI | 2513.HK | 通用基础大模型实验室 | IPO HK$116.20 → HK$510.0（+339%） |
-| MiniMax | 00100.HK | 通用/多模态基础模型公司 | IPO HK$165 → HK$218.8（+33%） |
-| SenseTime 商汤 | 00020.HK | 生成式 AI、计算机视觉与解决方案平台 | 2026-12-18 收盘 HK$0.97，约 6.4× LTM 收入 |
-| Phancy 范式智能 | 06682.HK | 企业 AI 平台与智能体服务 | 2026-12-18 收盘 HK$20.78，约 1.2× LTM 收入 |
-| 中科闻歌 Wenge AI | 01956.HK | 企业级决策大模型与 AI 解决方案商 | IPO HK$60.70 → HK$42.14（−31%）；约 14.6× LTM 收入 |
+| 智谱AI | 2513.HK | 通用基础大模型实验室 | IPO HK$116.20 → HK$471.0（+305%） |
+| MiniMax | 00100.HK | 通用/多模态基础模型公司 | IPO HK$165 → HK$258.8（+57%） |
+| SenseTime 商汤 | 00020.HK | 生成式 AI、计算机视觉与解决方案平台 | 2026-12-24 收盘 HK$1.00，约 6.6× LTM 收入 |
+| Phancy 范式智能 | 06682.HK | 企业 AI 平台与智能体服务 | 2026-12-24 收盘 HK$21.08，约 1.2× LTM 收入 |
+| 中科闻歌 Wenge AI | 01956.HK | 企业级决策大模型与 AI 解决方案商 | IPO HK$60.70 → HK$35.10（−42%）；约 12.1× LTM 收入 |
 
 > *Recent Hong Kong AI listings include foundation-model laboratories such as Zhipu AI and MiniMax, as well as enterprise-focused AI platforms. Wenge AI is an enterprise decision-intelligence provider and belongs in the Hong Kong-adjacent cohort.*
 
@@ -246,16 +250,20 @@ python scripts/validate_outputs.py
 
 ### Project Overview
 
-The information cutoff is December 18, 17:30 Beijing. Hong Kong prices end December 18 and US prices December 17. The Coding Plan, AutoClaw and M4 windows each have nine drift observations. MFlashKV has eight and ZCode 4.2.0 has seven. Wenge shareholders approved buyback and issuance mandates after the December 17 close. Its approval and M4 US hosting each have one reaction observation. [Source review](data/disclosure_review_2026-12-18.csv)
+The information cutoff is December 25, 17:30 Beijing. Both markets closed early on December 24 for Christmas Eve. The original five releases and block bootstrap still end on August 31. The M4 launch, MFlashKV and ZCode 4.2.0 windows have nine drift observations each. M4 Highspeed has six, US hosting and Wenge’s vote have three each, and Zhipu’s December awards have two. [Supplementary windows](eventstudy/october_window_update.csv) [Source review](data/disclosure_review_2026-12-25.csv)
+
+Zhipu’s release log dates the GLM-5.4 API to December 2, correcting the previous availability check. The December 23 model-weight announcement followed the Hong Kong close. The licence requires a security review before commercial use for model-as-a-service operators whose group revenue exceeds US$1bn over any consecutive 12 months. December 24 supplied just one reaction observation. [API release log](https://docs.bigmodel.cn/cn/update/new-releases) · [Model history](https://huggingface.co/zai-org/GLM-5.4/commits/main) · [Licence](https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE)
+
+MiniMax published four electronic design automation (EDA) partnerships and an M4 demonstration at 12:11 Beijing on December 22. The two reaction sessions and one drift session overlap US hosting and Zhipu’s employee awards. The announcement gives no contract amount, paid M4 volume or realised revenue. [Company release](https://www.minimax.io/blog/eda-chip-design) · [Channel and pricing checks](data/disclosure_review_2026-12-25.csv)
 
 MiniMax announced M4 Highspeed at 23:07 Beijing on December 14 and US partner hosting at 16:26 on December 17, both after the Hong Kong close. Listed rates per million input/output/cache-read tokens are US$1.60/6.20/0.10 for international Highspeed, US$1.20/4.65/0.075 for US-hosted standard M4, US$2.40/9.30/0.15 for US-hosted Highspeed and CNY10/40/0.60 for mainland Highspeed. These additions use metered API billing. Standard M4 remains available via subscription. The model weights and their licence are pending, and paid usage and realised revenue remain undisclosed. [International rates](https://platform.minimax.io/docs/pricing/overview) · [Mainland rates](https://platform.minimax.cn/docs/pricing/overview) · [Model repository](https://github.com/MiniMax-AI/MiniMax-M4)
 
 
-I built this project around a valuation problem that conventional earnings-surprise analysis handles poorly. Zhipu AI listed under 2513.HK on 8 January 2026, becoming the first publicly traded foundation-model laboratory. By the close on 18 December, its market capitalization was approximately US$31.9 billion. Results released after the 31 August close showed H1 revenue of RMB953.9 million, up 399.7 percent, with open-platform and API sales contributing 86.5 percent. Operating loss nevertheless widened to RMB2.15 billion, and adjusted net loss increased by 12.1 percent. The central question is therefore measurable: how much future operating performance has the market already paid for?
+I built this project around a valuation problem that conventional earnings-surprise analysis handles poorly. Zhipu AI listed under 2513.HK on 8 January 2026, becoming the first publicly traded foundation-model laboratory. By the close on 24 December, its market capitalization was approximately US$29.4 billion. Results released after the 31 August close showed H1 revenue of RMB953.9 million, up 399.7 percent, with open-platform and API sales contributing 86.5 percent. Operating loss nevertheless widened to RMB2.15 billion, and adjusted net loss increased by 12.1 percent. The central question is therefore measurable: how much future operating performance has the market already paid for?
 
 The project asks what investors are pricing when near-term earnings provide little information. I use a three-scenario DCF, reverse DCF, layered comparables and a real-options interpretation to establish a fundamental range. I then define model releases and benchmark gains as capability-surprise events and run a peer-adjusted event study using MiniMax as the comparison firm.
 
-I separate reported facts from forecast choices. The company gave no full-year revenue guidance; the model's US$700 million FY2026E revenue uses H1 actuals and the August run-rate, while a −100 percent FY2026 operating margin assumes substantial improvement from the reported H1 margin of −225 percent. The probability-weighted DCF is about HK$116 per share, or 22.8 percent of the HK$510.0 December 18 close. The reverse DCF requires roughly US$36.8 billion of 2035 revenue, a 55.3 percent compound annual growth rate from the FY2026E base. These outputs describe the assumptions embedded in the price rather than a price target.
+I separate reported facts from forecast choices. The company gave no full-year revenue guidance; the model's US$700 million FY2026E revenue uses H1 actuals and the August run-rate, while a −100 percent FY2026 operating margin assumes substantial improvement from the reported H1 margin of −225 percent. The probability-weighted DCF is about HK$116 per share, or 24.6 percent of the HK$471.0 December 24 close. The reverse DCF requires roughly US$33.5 billion of 2035 revenue, a 53.7 percent compound annual growth rate from the FY2026E base. These outputs describe the assumptions embedded in the price rather than a price target.
 
 The event study covers five independently dated GLM events from GLM-5 through GLM-5.3. The average two-day reaction is 13.7 percent before peer adjustment and 15.3 percent after adjustment. The adjusted reaction lies at the 99.2nd percentile of the block-bootstrap null distribution. Adjusted subsequent drift averages 16.8 percent but remains within the null distribution's 95 percent interval, so durable drift is not statistically established. The sample covers one company during its first eight months as a listed firm, so I present the result as diagnostic evidence from an undergraduate case. It cannot establish a general market anomaly.
 
@@ -272,7 +280,7 @@ The event study covers five independently dated GLM events from GLM-5 through GL
 
 | Time available | Suggested entry point |
 |---|---|
-| About 1 minute | Read the [valuation results](#valuation-summary-market-row-at-2026-12-18) and [event study](#event-study) |
+| About 1 minute | Read the [valuation results](#valuation-summary-market-row-at-2026-12-24) and [event study](#event-study) |
 | About 10 minutes | Open the [presentation](presentation/zhipu_beamer.pdf) |
 | Full review | Read the [paper](paper/main.pdf) |
 | Assumption check | Inspect the [valuation model](model/valuation_model.xlsx) and [comparable-company data](data/valuation_comps.csv) |
@@ -306,9 +314,9 @@ The mix has shifted decisively from on-premise deployment toward API usage and s
 
 MiniMax released its [interim results](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600680.pdf) after the 26 August close. Revenue rose 283.1 percent to US$116.6 million, while Open Platform and enterprise-service revenue rose 703.1 percent to US$73.9 million, or 63.4 percent of the total. Gross margin improved from 12.1 to 17.9 percent, but adjusted net loss widened from US$138.7 million to US$293.0 million. The US$165.2 million LTM revenue used in the peer multiple equals FY2025 revenue less H1 2025 plus H1 2026; it is not a simple annualisation of the latest half.
 
-The Hong Kong exchange published Zhipu’s award notice at 21:48 Beijing on December 18, after the 17:30 snapshot. The awards cover 840,964 H shares and are subject to acceptance and vesting. The issued-share basis remains 487,588,090. December 21 is the first scheduled reaction session, with zero reaction and drift observations at the current market cutoff. [HKEX award notice](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801705.pdf)
+Zhipu’s 840,964 employee awards were announced on December 18 at 21:48 Beijing. The reaction covers December 21 and 22, with two of nine drift sessions observed. Acceptance and vesting remain conditional. The valuation uses 487,588,090 issued shares. [HKEX award notice](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801705.pdf)
 
-### Valuation Summary (market row at 2026-12-18)
+### Valuation Summary (market row at 2026-12-24)
 
 WACC remains 13.5 percent for comparability. Shares are 487.588 million after the September placement. The US$6.293 billion pro forma bridge adds completed placement and bond proceeds to June unrestricted net cash and the July placement, and deducts an issue-date bond-principal proxy of US$3,000.64m (gross proceeds / 1.005). This is not IFRS fair value or a reported September cash balance and excludes undisclosed subsequent cash burn. The live workbook is [`model/valuation_model.xlsx`](model/valuation_model.xlsx), and the paper's Appendix B contains the full ten-year Base case.
 
@@ -318,21 +326,23 @@ WACC remains 13.5 percent for comparability. Shares are 487.588 million after th
 | Base (p=0.45) | 31% | 28% | $6.3B | 102 |
 | Bull (p=0.20) | 47% | 35% | $15.9B | 255 |
 | **Probability weighted** | N/A | N/A | **$7.3B** | **116** |
-| *Market (2026-12-18, close)* | N/A | N/A | *$31.9B* | *510.0* |
+| *Market (2026-12-24, close)* | N/A | N/A | *$29.4B* | *471.0* |
 
-**Reverse DCF** fixes the FY2026E base and solves for the growth path required by the observed price. It points to approximately US$36.8 billion of 2035 revenue, equivalent to roughly 55.3 percent annual growth from 2026 through 2035. At 10 percent WACC and a 50 percent terminal margin, required revenue is about US$10.9 billion; at 15 percent WACC and a 40 percent margin, it is about US$52.7 billion.
-For the two listed foundation-model companies, the comparison now uses one rule: 18 December 2026 equity value divided by LTM revenue through 2026H1. Zhipu's RMB1,487.3 million LTM revenue, equal to FY2025 less H1 2025 plus H1 2026, translates to US$209.5 million at RMB7.1/US$ and gives **152.2×**. MiniMax is at **59.9×** on US$165.2 million of LTM revenue.
+**Reverse DCF** fixes the FY2026E base and solves for the growth path required by the observed price. It points to approximately US$33.5 billion of 2035 revenue, equivalent to roughly 53.7 percent annual growth from 2026 through 2035. At 10 percent WACC and a 50 percent terminal margin, required revenue is about US$9.8 billion; at 15 percent WACC and a 40 percent margin, it is about US$48.1 billion.
+For the two listed foundation-model companies, the comparison now uses one rule: 24 December 2026 equity value divided by LTM revenue through 2026H1. Zhipu's RMB1,487.3 million LTM revenue, equal to FY2025 less H1 2025 plus H1 2026, translates to US$209.5 million at RMB7.1/US$ and gives **140.6×**. MiniMax is at **70.8×** on US$165.2 million of LTM revenue.
 Paired private-market references for OpenAI, Anthropic, and Mistral run from **20.5× to 39.0×**, with a **34.1× median**.
-The private range still applies to Zhipu's FY2026E revenue because the private-company observations use contemporaneous revenue run-rates; it implies approximately HK$230 to HK$437 per share, below the HK$510.0 close. Applying MiniMax's LTM multiple to Zhipu's LTM revenue gives about HK$200.6, 60.7 percent below the market. On the uniform listed-company basis, Zhipu trades at 2.54 times MiniMax's revenue multiple.
+The private range still applies to Zhipu's FY2026E revenue because the private-company observations use contemporaneous revenue run-rates; it implies approximately HK$230 to HK$437 per share, below the HK$471.0 close. Applying MiniMax's LTM multiple to Zhipu's LTM revenue gives about HK$237.3, 49.6 percent below the market. On the uniform listed-company basis, Zhipu trades at 1.99 times MiniMax's revenue multiple.
 SenseTime, Phancy, and Wenge AI form a separate Hong Kong-adjacent cohort, while Palantir, Cloudflare, and Snowflake are commercialization references. Neither cohort enters the private-deal range. Row-level bases and sources are in [`data/valuation_comps.csv`](data/valuation_comps.csv).
 
 ### Anthropic commercialization and valuation illustration
 
 Anthropic’s DCF enterprise value is US$788.5bn under its December 31, 2026 operating scenario. Its US$64bn annual revenue anchor requires US$30.758bn in Q4 after US$33.242bn of reported revenue in the first nine months. The October US$1.5tn and earlier US$2tn discussions remain historical scenarios. [Method comparison](ANTHROPIC_COMPARISON.md)
 
-Anthropic closed its IPO, full overallotment and US$26.0bn private placement on November 20 US time. Issuer gross proceeds were US$91.58bn from the IPO and US$117.58bn including the placement. Selling shareholders received a separate US$1.96bn gross. Prospectus estimates of issuer net proceeds and net proceeds after RSU withholding are US$117.0bn and US$112.7bn. ANT closed at US$137.50 on December 17, 65.66% above the offer. The pro forma Class A and accounting-outstanding Class N share count implies a US$1,721.5bn equity proxy. [Settlement and market bridge](eventstudy/anthropic_ipo_settled_bridge.csv)
+Anthropic closed its IPO, full overallotment and US$26.0bn private placement on November 20 US time. Issuer gross proceeds were US$91.58bn from the IPO and US$117.58bn including the placement. Selling shareholders received a separate US$1.96bn gross. Prospectus estimates of issuer net proceeds and net proceeds after RSU withholding are US$117.0bn and US$112.7bn. ANT closed at US$157.05 on December 24, 89.22% above the offer. The pro forma Class A and accounting-outstanding Class N share count implies a US$1,966.2bn equity proxy. [Settlement and market bridge](eventstudy/anthropic_ipo_settled_bridge.csv)
 
-Nasdaq released its final list at 20:00 EST on December 11 (09:00 Beijing on December 12), confirming ANT will join the Nasdaq-100 before the December 21 open. Russell US inclusion took effect at the December 14 open, with FTSE GEIS inclusion scheduled before the December 21 open. [Nasdaq final list](https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12) · [FTSE Russell notice](https://research.ftserussell.com/products/index-notices/home/getnotice?id=2622567)
+ANT joined the Nasdaq-100 before the December 21 open. Anthropic released Claude Opus 5.6 and Sonnet 5.6 that day at their predecessors’ standard API prices. The US$148.50 close was down 4.24% from December 18. The overlapping announcements preclude attribution. The next prospectus tranche of up to 303 million shares is scheduled for resale eligibility on January 5, 2027. [Nasdaq](https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12) · [Issuer release](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [Prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+
+TeraWulf’s December 16 filing records an interest-sharing agreement on US$5.25bn of notes priced by its subsidiary Raylan Finance. Closing is expected December 28, subject to conditions. At 1.6875% of face, Anthropic’s share would be US$88.59m for a full year outstanding. The workbook isolates this exposure in Inputs D242–D244. The cash bridge excludes the landlord’s principal, and the forecasts include no separate coupon deduction. [Counterparty 8-K](https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-079803/wulf-20261216.htm) · [Closing quote](https://www.nasdaq.com/articles/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-2-trillion)
 
 The December 15 prospectus resale-eligibility ceiling was 303 million shares (174 million Class A and 129 million Class N). ANT closed at US$129.22 that session (+4.88%). Actual sales have not been disclosed. At 12:16 EST on December 16 (01:16 Beijing on December 17), Bloomberg reported talks for roughly US$17bn of chip financing. The financing bridge uses disclosed transactions. [Final prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) · [Bloomberg report](https://news.bloomberglaw.com/tech-and-telecom-law/anthropic-seeks-17-billion-debt-deal-to-buy-nvidia-chips-1)
 
@@ -380,7 +390,7 @@ This article revision has no word-count cap. The default validator retains the c
 
 ### Weekly refresh
 
-The December 18 snapshot uses completed Hong Kong sessions through December 18 and US sessions through December 17. Tushare supplied Alphabet, Tencent Finance supplied Hong Kong bars except the December 18 Alibaba bar, which came from East Money, and Nasdaq supplied the other US daily bars. Yahoo supplied the contextual price bridge. [Market source manifest](data/market_refresh_2026-12-18.csv)
+Hong Kong and US prices both end December 24. Hong Kong traded a half-day and the US session ended at 13:00 EST (02:00 Beijing on December 25). Tencent Finance supplied Hong Kong bars. Yahoo Finance supplied US bars and the contextual price bridge. ET Net confirmed Zhipu and MiniMax OHLC, and a Nasdaq-hosted report corroborated the ANT close. [Market source manifest](data/market_refresh_2026-12-24.csv)
 
 `python scripts/refresh_1011.py` rebuilds the valuation snapshot from staged market data; `python scripts/anthropic_ipo_crosscheck.py` reproduces the latest companion assumptions. The contextual price bridge is staged before rebuilding; `refresh_comps_quotes.py` is an October 23 snapshot script and must not be run unchanged for this weekly cutoff. `node scripts/refresh_anthropic_disclosures.mjs` applies the latest disclosure inputs to the companion workbook. Workbook edits use the bundled artifact-tool; PDF outputs use local XeLaTeX. The original August event sample remains fixed.
 
